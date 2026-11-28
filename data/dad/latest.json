@@ -4,7 +4,7 @@
     "key": "dad",
     "displayName": "Dad"
   },
-  "capturedAt": "2026-11-27T19:47:40.202Z",
+  "capturedAt": "2026-11-28T18:41:00.582Z",
   "playedTitles": [
     {
       "titleId": "CUSA00001_00",
@@ -1617,11 +1617,11 @@
       "name": "Grand Theft Auto VI",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
       "category": "ps5_native_game",
-      "playCount": 23,
-      "playDurationIso": "PT11H7M37S",
-      "playDurationMinutes": 668,
+      "playCount": 24,
+      "playDurationIso": "PT11H49M42S",
+      "playDurationMinutes": 710,
       "firstPlayed": "2026-11-19T05:00:26.320000Z",
-      "lastPlayed": "2026-11-27T05:19:37.440000Z"
+      "lastPlayed": "2026-11-28T05:36:31.510000Z"
     },
     {
       "titleId": "PPSA01576_00",
