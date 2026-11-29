@@ -44,16 +44,16 @@
         "released": "1996-06-22"
       },
       {
-        "name": "BioShock Infinite",
-        "rawgId": 4062,
-        "rating": 94,
-        "released": "2013-03-26"
-      },
-      {
         "name": "Batman: Arkham City",
         "rawgId": 28623,
         "rating": 94,
         "released": "2011-10-18"
+      },
+      {
+        "name": "BioShock Infinite",
+        "rawgId": 4062,
+        "rating": 94,
+        "released": "2013-03-26"
       },
       {
         "name": "The Elder Scrolls V: Skyrim",
@@ -193,7 +193,7 @@
     "Indie"
   ],
   "metadata": {
-    "generated_at": "2026-11-28T18:41:09.193Z",
+    "generated_at": "2026-11-29T19:00:05.165Z",
     "rawg_base_url": "https://rawg.io",
     "attribution": "Data from RAWG.io",
     "build": "v0.1.0"
