@@ -4,7 +4,7 @@
     "key": "braidan",
     "displayName": "Braidan"
   },
-  "capturedAt": "2026-12-02T08:29:09.073Z",
+  "capturedAt": "2026-12-03T13:06:46.546Z",
   "playedTitles": [
     {
       "titleId": "CUSA00079_00",
@@ -339,7 +339,7 @@
     {
       "titleId": "CUSA12057_00",
       "name": "Fallout 76",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1214/4240708e955c460e92bcaa1f453f1e50567f29fce6636431.png",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1116/eb7806f0341cd0766af0edcf3c957dbbfa4b15f43d86c9cc.png",
       "category": "ps4_game",
       "playCount": 2,
       "playDurationIso": "PT29M58S",
@@ -473,11 +473,11 @@
       "name": "Sackboy: A Big Adventure",
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1614/TJiBEQMJ9qa93lWBu4sKScY9.png",
       "category": "ps5_native_game",
-      "playCount": 47,
-      "playDurationIso": "PT31H10M25S",
-      "playDurationMinutes": 1870,
+      "playCount": 48,
+      "playDurationIso": "PT31H26M25S",
+      "playDurationMinutes": 1886,
       "firstPlayed": "2026-03-21T15:37:09.430000Z",
-      "lastPlayed": "2026-11-23T19:17:51.830000Z"
+      "lastPlayed": "2026-12-02T19:35:12.650000Z"
     },
     {
       "titleId": "PPSA01325_00",
@@ -715,11 +715,11 @@
       "name": "Marvel's Spider-Man 2",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1219/1c7b75d8ed9271516546560d219ad0b22ee0a263b4537bd8.png",
       "category": "ps5_native_game",
-      "playCount": 68,
+      "playCount": 69,
       "playDurationIso": "PT86H19M",
       "playDurationMinutes": 5179,
       "firstPlayed": "2025-12-05T21:40:43.910000Z",
-      "lastPlayed": "2026-11-26T14:19:58.800000Z"
+      "lastPlayed": "2026-12-02T20:45:19.920000Z"
     },
     {
       "titleId": "PPSA03098_00",
@@ -847,11 +847,11 @@
       "name": "Disney Dreamlight Valley",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0318/24f1b6f37f6295196a8055bcf43c2b95609bd0850ac4f023.png",
       "category": "ps5_native_game",
-      "playCount": 80,
-      "playDurationIso": "PT55H3M7S",
-      "playDurationMinutes": 3303,
+      "playCount": 82,
+      "playDurationIso": "PT55H39M50S",
+      "playDurationMinutes": 3340,
       "firstPlayed": "2024-11-10T13:38:46.390000Z",
-      "lastPlayed": "2026-11-01T12:19:56.940000Z"
+      "lastPlayed": "2026-12-02T20:13:26.500000Z"
     },
     {
       "titleId": "PPSA06081_00",
@@ -1265,11 +1265,11 @@
       "name": "ASTRO BOT",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/8f15268257b878597757fcc5f2c9545840867bc71fc863b1.png",
       "category": "ps5_native_game",
-      "playCount": 87,
+      "playCount": 88,
       "playDurationIso": "PT73H45M7S",
       "playDurationMinutes": 4425,
       "firstPlayed": "2024-09-10T20:15:38.810000Z",
-      "lastPlayed": "2026-11-24T12:33:11.130000Z"
+      "lastPlayed": "2026-12-02T19:35:17.540000Z"
     },
     {
       "titleId": "PPSA22695_00",
@@ -1309,11 +1309,11 @@
       "name": "NBA BOUNCE",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2715/32a9405d4eeda54216f93c2a41213866d67c2c6e8719b3a9.png",
       "category": "ps5_native_game",
-      "playCount": 2,
+      "playCount": 3,
       "playDurationIso": "PT1H44M13S",
       "playDurationMinutes": 104,
       "firstPlayed": "2026-11-15T19:02:44.120000Z",
-      "lastPlayed": "2026-11-22T15:03:10.790000Z"
+      "lastPlayed": "2026-12-02T20:13:29.970000Z"
     },
     {
       "titleId": "PPSA25153_00",
@@ -2748,15 +2748,15 @@
         "platinum": 1
       },
       "earned": {
-        "bronze": 10,
+        "bronze": 11,
         "silver": 13,
         "gold": 1,
         "platinum": 0
       },
-      "earnedTotal": 24,
-      "progress": 60,
+      "earnedTotal": 25,
+      "progress": 61,
       "hasPlatinum": false,
-      "lastTrophyAt": "2026-11-26T13:25:18Z"
+      "lastTrophyAt": "2026-12-02T21:07:45Z"
     },
     {
       "npCommunicationId": "NPWR23684_00",

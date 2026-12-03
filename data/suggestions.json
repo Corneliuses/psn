@@ -50,16 +50,16 @@
         "released": "2013-03-26"
       },
       {
-        "name": "The Elder Scrolls V: Skyrim",
-        "rawgId": 5679,
-        "rating": 94,
-        "released": "2011-11-11"
-      },
-      {
         "name": "Quake",
         "rawgId": 54491,
         "rating": 94,
         "released": "1996-06-22"
+      },
+      {
+        "name": "The Elder Scrolls V: Skyrim",
+        "rawgId": 5679,
+        "rating": 94,
+        "released": "2011-11-11"
       }
     ],
     "Adventure": [
@@ -193,7 +193,7 @@
     "Indie"
   ],
   "metadata": {
-    "generated_at": "2026-12-02T08:29:12.781Z",
+    "generated_at": "2026-12-03T13:06:51.048Z",
     "rawg_base_url": "https://rawg.io",
     "attribution": "Data from RAWG.io",
     "build": "v0.1.0"
