@@ -8,16 +8,16 @@
         "released": "2009-10-13"
       },
       {
-        "name": "The Last Of Us",
-        "rawgId": 3990,
-        "rating": 95,
-        "released": "2013-06-14"
-      },
-      {
         "name": "Red Dead Redemption",
         "rawgId": 4544,
         "rating": 95,
         "released": "2010-05-18"
+      },
+      {
+        "name": "The Last Of Us",
+        "rawgId": 3990,
+        "rating": 95,
+        "released": "2013-06-14"
       },
       {
         "name": "Elden Ring",
@@ -38,10 +38,10 @@
         "released": "2002-10-27"
       },
       {
-        "name": "Batman: Arkham City",
-        "rawgId": 28623,
+        "name": "Quake",
+        "rawgId": 54491,
         "rating": 94,
-        "released": "2011-10-18"
+        "released": "1996-06-22"
       },
       {
         "name": "BioShock Infinite",
@@ -50,10 +50,10 @@
         "released": "2013-03-26"
       },
       {
-        "name": "Quake",
-        "rawgId": 54491,
+        "name": "Batman: Arkham City",
+        "rawgId": 28623,
         "rating": 94,
-        "released": "1996-06-22"
+        "released": "2011-10-18"
       },
       {
         "name": "The Elder Scrolls V: Skyrim",
@@ -193,7 +193,7 @@
     "Indie"
   ],
   "metadata": {
-    "generated_at": "2026-12-03T13:06:51.048Z",
+    "generated_at": "2026-12-04T19:36:27.155Z",
     "rawg_base_url": "https://rawg.io",
     "attribution": "Data from RAWG.io",
     "build": "v0.1.0"
