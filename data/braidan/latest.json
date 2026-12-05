@@ -4,7 +4,7 @@
     "key": "braidan",
     "displayName": "Braidan"
   },
-  "capturedAt": "2026-12-04T19:36:22.946Z",
+  "capturedAt": "2026-12-05T19:05:51.088Z",
   "playedTitles": [
     {
       "titleId": "CUSA00079_00",
@@ -858,11 +858,11 @@
       "name": "Totally Accurate Battle Simulator",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202308/1512/a800dc5a941af33b5f7b7371f907a0fe26f3c435e4c20f60.png",
       "category": "ps5_native_game",
-      "playCount": 11,
+      "playCount": 12,
       "playDurationIso": "PT5H28M54S",
       "playDurationMinutes": 329,
       "firstPlayed": "2025-11-14T21:19:10.770000Z",
-      "lastPlayed": "2026-10-11T22:57:15.560000Z"
+      "lastPlayed": "2026-12-05T14:47:00.650000Z"
     },
     {
       "titleId": "PPSA06141_00",
@@ -1001,11 +1001,11 @@
       "name": "We Love Katamari REROLL+ Royal Reverie",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202302/2202/d04bb6cf2105692c87ef0301b1d466ec1c5fe93e52231587.png",
       "category": "ps5_native_game",
-      "playCount": 3,
-      "playDurationIso": "PT1H43M42S",
-      "playDurationMinutes": 104,
+      "playCount": 4,
+      "playDurationIso": "PT1H45M44S",
+      "playDurationMinutes": 106,
       "firstPlayed": "2024-12-14T12:51:53.440000Z",
-      "lastPlayed": "2025-05-17T16:49:27.590000Z"
+      "lastPlayed": "2026-12-05T14:44:59.600000Z"
     },
     {
       "titleId": "PPSA08977_00",
@@ -1265,11 +1265,11 @@
       "name": "ASTRO BOT",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/8f15268257b878597757fcc5f2c9545840867bc71fc863b1.png",
       "category": "ps5_native_game",
-      "playCount": 88,
-      "playDurationIso": "PT77H32M13S",
-      "playDurationMinutes": 4652,
+      "playCount": 89,
+      "playDurationIso": "PT79H25M44S",
+      "playDurationMinutes": 4766,
       "firstPlayed": "2024-09-10T20:15:38.810000Z",
-      "lastPlayed": "2026-12-02T19:35:17.540000Z"
+      "lastPlayed": "2026-12-05T14:42:45.480000Z"
     },
     {
       "titleId": "PPSA22695_00",
@@ -1298,11 +1298,11 @@
       "name": "LEGO® Voyagers",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/0315/fe31801a1a8b45f96fbaa57cc248e93bbc9a916a1b5457ba.png",
       "category": "ps5_native_game",
-      "playCount": 1,
-      "playDurationIso": "PT48M48S",
+      "playCount": 2,
+      "playDurationIso": "PT49M10S",
       "playDurationMinutes": 49,
       "firstPlayed": "2025-09-22T23:59:00.420000Z",
-      "lastPlayed": "2025-09-23T11:32:38.010000Z"
+      "lastPlayed": "2026-12-05T14:45:55.330000Z"
     },
     {
       "titleId": "PPSA25034_00",
@@ -1347,6 +1347,17 @@
       "playDurationMinutes": 15,
       "firstPlayed": "2026-07-10T13:53:44.090000Z",
       "lastPlayed": "2026-11-01T16:11:08.990000Z"
+    },
+    {
+      "titleId": "PPSA25907_00",
+      "name": "Hela: of Mice & Magic",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0909/0310329028455a9a9c53905b78f86f5e61bf8bdb934b345c.png",
+      "category": "ps5_native_game",
+      "playCount": 1,
+      "playDurationIso": "PT42M49S",
+      "playDurationMinutes": 43,
+      "firstPlayed": "2026-12-04T21:14:53.320000Z",
+      "lastPlayed": "2026-12-04T21:58:07.010000Z"
     },
     {
       "titleId": "PPSA26858_00",
@@ -1441,11 +1452,11 @@
       "name": "Shrek 2 Remastered",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1520/55a2d8335f4cf30e94ae7747778dc007fda46a2c963e44ac.png",
       "category": "ps5_native_game",
-      "playCount": 3,
-      "playDurationIso": "PT1H44M27S",
-      "playDurationMinutes": 104,
+      "playCount": 4,
+      "playDurationIso": "PT1H45M14S",
+      "playDurationMinutes": 105,
       "firstPlayed": "2026-11-14T13:01:48.560000Z",
-      "lastPlayed": "2026-11-20T22:55:09.560000Z"
+      "lastPlayed": "2026-12-05T14:46:58.740000Z"
     },
     {
       "titleId": "PPSA32718_00",
@@ -2844,7 +2855,7 @@
       "earnedTotal": 27,
       "progress": 46,
       "hasPlatinum": false,
-      "lastTrophyAt": "2025-06-19T12:18:47Z"
+      "lastTrophyAt": "2026-12-05T14:26:47Z"
     },
     {
       "npCommunicationId": "NPWR24213_00",
@@ -3989,6 +4000,28 @@
       "progress": 7,
       "hasPlatinum": false,
       "lastTrophyAt": "2026-01-10T16:53:44Z"
+    },
+    {
+      "npCommunicationId": "NPWR48231_00",
+      "name": "Hela",
+      "platform": "PS5",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR48231_00/43b8768e-9cef-42c5-b1ef-7254ecbfb8a3.png",
+      "defined": {
+        "bronze": 19,
+        "silver": 9,
+        "gold": 2,
+        "platinum": 0
+      },
+      "earned": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTotal": 2,
+      "progress": 4,
+      "hasPlatinum": false,
+      "lastTrophyAt": "2026-12-04T21:46:49Z"
     },
     {
       "npCommunicationId": "NPWR48506_00",

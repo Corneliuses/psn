@@ -4,7 +4,7 @@
     "key": "dad",
     "displayName": "Dad"
   },
-  "capturedAt": "2026-12-04T19:36:22.131Z",
+  "capturedAt": "2026-12-05T19:05:49.931Z",
   "playedTitles": [
     {
       "titleId": "CUSA00001_00",
@@ -1439,7 +1439,7 @@
     {
       "titleId": "CUSA12057_00",
       "name": "Fallout 76",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202608/1214/4240708e955c460e92bcaa1f453f1e50567f29fce6636431.png",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1116/eb7806f0341cd0766af0edcf3c957dbbfa4b15f43d86c9cc.png",
       "category": "ps4_game",
       "playCount": 131,
       "playDurationIso": "PT114H56M21S",
@@ -1617,11 +1617,11 @@
       "name": "Grand Theft Auto VI",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
       "category": "ps5_native_game",
-      "playCount": 39,
+      "playCount": 40,
       "playDurationIso": "PT35H39M59S",
       "playDurationMinutes": 2140,
       "firstPlayed": "2026-11-19T05:00:26.320000Z",
-      "lastPlayed": "2026-12-04T06:16:39.250000Z"
+      "lastPlayed": "2026-12-05T07:17:08.640000Z"
     },
     {
       "titleId": "PPSA01576_00",
@@ -1662,10 +1662,10 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/3017/wYAvR9akyRjDjy75S4zCLAGi.png",
       "category": "ps5_native_media_app",
       "playCount": 399,
-      "playDurationIso": "PT166H24M4S",
-      "playDurationMinutes": 9984,
+      "playDurationIso": "PT166H37M26S",
+      "playDurationMinutes": 9997,
       "firstPlayed": "2023-07-19T15:49:49.690000Z",
-      "lastPlayed": "2026-12-04T06:16:45.320000Z"
+      "lastPlayed": "2026-12-04T06:30:12.020000Z"
     },
     {
       "titleId": "PPSA01768_00",
@@ -7013,7 +7013,7 @@
       "earnedTotal": 7,
       "progress": 10,
       "hasPlatinum": false,
-      "lastTrophyAt": "2026-12-03T15:12:43Z"
+      "lastTrophyAt": "2026-12-05T07:27:15Z"
     },
     {
       "npCommunicationId": "NPWR21143_00",
@@ -9258,6 +9258,28 @@
       "progress": 59,
       "hasPlatinum": false,
       "lastTrophyAt": "2026-07-08T18:07:11Z"
+    },
+    {
+      "npCommunicationId": "NPWR48231_00",
+      "name": "Hela",
+      "platform": "PS5",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR48231_00/43b8768e-9cef-42c5-b1ef-7254ecbfb8a3.png",
+      "defined": {
+        "bronze": 19,
+        "silver": 9,
+        "gold": 2,
+        "platinum": 0
+      },
+      "earned": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTotal": 2,
+      "progress": 4,
+      "hasPlatinum": false,
+      "lastTrophyAt": "2026-12-04T21:46:49Z"
     },
     {
       "npCommunicationId": "NPWR48753_00",

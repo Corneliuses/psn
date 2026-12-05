@@ -956,6 +956,18 @@
     "genres": [],
     "checkedAt": "2026-07-24T12:30:47.007Z"
   },
+  "hela: of mice & magic": {
+    "rawgId": 451,
+    "matchedName": "EARTHLOCK: Festival of Magic",
+    "genres": [
+      "Adventure",
+      "Action",
+      "RPG",
+      "Strategy",
+      "Indie"
+    ],
+    "checkedAt": "2026-12-05T19:05:52.658Z"
+  },
   "herc's adventures": {
     "rawgId": 52337,
     "matchedName": "Them's Fightin' Herds",
