@@ -4,7 +4,7 @@
     "key": "dad",
     "displayName": "Dad"
   },
-  "capturedAt": "2026-12-05T19:05:49.931Z",
+  "capturedAt": "2026-12-06T19:02:41.592Z",
   "playedTitles": [
     {
       "titleId": "CUSA00001_00",
@@ -1241,7 +1241,7 @@
     {
       "titleId": "CUSA07022_00",
       "name": "Fortnite",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2822/9540e915e26a7168ee5dfc697d8fa756b6a6343b8969d6e5.png",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0318/71d9fb31e4023ff2e5be7b630773c794fea5de1b4315375f.png",
       "category": "ps4_game",
       "playCount": 2,
       "playDurationIso": "PT1H38M47S",
@@ -1617,11 +1617,11 @@
       "name": "Grand Theft Auto VI",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
       "category": "ps5_native_game",
-      "playCount": 40,
-      "playDurationIso": "PT35H39M59S",
-      "playDurationMinutes": 2140,
+      "playCount": 44,
+      "playDurationIso": "PT36H50M41S",
+      "playDurationMinutes": 2211,
       "firstPlayed": "2026-11-19T05:00:26.320000Z",
-      "lastPlayed": "2026-12-05T07:17:08.640000Z"
+      "lastPlayed": "2026-12-06T07:15:04.090000Z"
     },
     {
       "titleId": "PPSA01576_00",
@@ -1661,11 +1661,11 @@
       "name": "YouTube",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/3017/wYAvR9akyRjDjy75S4zCLAGi.png",
       "category": "ps5_native_media_app",
-      "playCount": 399,
-      "playDurationIso": "PT166H37M26S",
-      "playDurationMinutes": 9997,
+      "playCount": 401,
+      "playDurationIso": "PT166H47M7S",
+      "playDurationMinutes": 10007,
       "firstPlayed": "2023-07-19T15:49:49.690000Z",
-      "lastPlayed": "2026-12-04T06:30:12.020000Z"
+      "lastPlayed": "2026-12-06T06:48:25.900000Z"
     },
     {
       "titleId": "PPSA01768_00",
@@ -2970,11 +2970,11 @@
       "name": "NBA 2K27",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2913/4a31f711e2ff460cd44ad646983f36533278cea61f639be9.png",
       "category": "ps5_native_game",
-      "playCount": 50,
-      "playDurationIso": "PT43H10M43S",
-      "playDurationMinutes": 2591,
+      "playCount": 53,
+      "playDurationIso": "PT44H5M29S",
+      "playDurationMinutes": 2645,
       "firstPlayed": "2026-10-19T04:01:05.910000Z",
-      "lastPlayed": "2026-12-03T06:41:53.590000Z"
+      "lastPlayed": "2026-12-06T05:57:08.070000Z"
     },
     {
       "titleId": "PPSA36327_00",
@@ -7013,7 +7013,7 @@
       "earnedTotal": 7,
       "progress": 10,
       "hasPlatinum": false,
-      "lastTrophyAt": "2026-12-05T07:27:15Z"
+      "lastTrophyAt": "2026-12-06T07:02:48Z"
     },
     {
       "npCommunicationId": "NPWR21143_00",
