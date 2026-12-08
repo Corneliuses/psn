@@ -8,6 +8,8 @@
  * (`webSearchQueries`) — the raw material for the answer's source links.
  */
 
+import { usageFrom, type GeminiUsageMetadata, type UsageReporter } from './usage';
+
 export const DEFAULT_GEMINI_MODEL = 'gemini-3.8-flash';
 export const GEMINI_API_BASE = 'https://generativelanguage.googleapis.com/v1beta';
 
@@ -39,6 +41,8 @@ export interface GeminiClientOptions {
   /** Per-request timeout in milliseconds. */
   timeoutMs?: number;
   apiBase?: string;
+  /** Told what each answered call used (counts only), for AI Console. Awaited; must not throw. */
+  reportUsage?: UsageReporter | undefined;
 }
 
 /** Thrown when Gemini is unreachable or returns an error; `app.ts` maps it to HTTP 502. */
@@ -62,6 +66,7 @@ interface GenerateContentResponse {
     };
   }[];
   promptFeedback?: { blockReason?: string };
+  usageMetadata?: GeminiUsageMetadata;
 }
 
 export interface GeminiClient {
@@ -111,6 +116,10 @@ export function createGeminiClient(options: GeminiClientOptions): GeminiClient {
         .map((part) => part.text)
         .join('');
       const grounding = candidate?.groundingMetadata;
+
+      // Counted before the checks below: a truncated or empty reply is still billed.
+      const used = options.reportUsage && usageFrom(model, body.usageMetadata, grounding?.webSearchQueries?.length ?? 0);
+      if (used) await options.reportUsage!(used).catch(() => {});
 
       // A reply cut off at the token cap is unfinished JSON, and a non-blocked
       // reply with no text is nothing to answer with; neither may pass as an

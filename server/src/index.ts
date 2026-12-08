@@ -4,6 +4,7 @@ import { resolve } from 'node:path';
 
 import { createApp } from './app';
 import { DEFAULT_GEMINI_MODEL, createGeminiClient } from './gemini';
+import { aiConsoleReporter } from './usage';
 
 /*
  * Process entrypoint. Configuration is environment only:
@@ -15,6 +16,7 @@ import { DEFAULT_GEMINI_MODEL, createGeminiClient } from './gemini';
  *   CHAT_RATE_LIMIT_PER_MINUTE       per-client cap, default 10
  *   CHAT_GLOBAL_RATE_LIMIT_PER_MINUTE server-wide cap, default 60
  *   CHAT_ALLOWED_ORIGIN              CORS origin(s), comma-separated, for a site hosted elsewhere (e.g. Amplify)
+ *   AI_CONSOLE_KEY                   optional — reports token counts (never text) to ai.brcornelius.com
  *   CHAT_TRUST_PROXY                 "1" when a trusted proxy appends the caller to X-Forwarded-For
  *                                    (the Lambda function URL); unset, the socket address keys the rate limit
  *
@@ -51,7 +53,11 @@ const allowedOrigins = (process.env.CHAT_ALLOWED_ORIGIN ?? '')
   .filter(Boolean);
 
 const app = createApp({
-  gemini: createGeminiClient({ apiKey, model: process.env.GEMINI_MODEL ?? DEFAULT_GEMINI_MODEL }),
+  gemini: createGeminiClient({
+    apiKey,
+    model: process.env.GEMINI_MODEL ?? DEFAULT_GEMINI_MODEL,
+    reportUsage: aiConsoleReporter({ key: process.env.AI_CONSOLE_KEY }),
+  }),
   ...(staticDir ? { staticDir } : {}),
   ...(allowedOrigins.length ? { allowedOrigins } : {}),
   rateLimitPerMinute: intEnv('CHAT_RATE_LIMIT_PER_MINUTE', 10),

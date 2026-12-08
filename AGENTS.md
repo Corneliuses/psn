@@ -30,6 +30,7 @@ psn/
 │   │   ├── help.ts     # Pure core: guardrail prompt, request validation, source contract
 │   │   ├── gemini.ts   # fetch-based Gemini REST client (Google Search grounding on)
 │   │   ├── app.ts      # node:http handler: /api/chat, /api/health, static site
+│   │   ├── usage.ts    # AI Console usage reporting (token counts only; off without AI_CONSOLE_KEY)
 │   │   └── index.ts    # Process entrypoint, env config
 │   ├── deploy/         # aws-lambda.sh — idempotent Lambda + function URL rollout, Amplify wiring
 │   └── test/           # Vitest, fixture-based with a fake Gemini — no key, no network
