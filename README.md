@@ -162,10 +162,11 @@ every push to `main` that touches `server/` (and on demand). It needs the `AWS_A
 repository variables. Optional server settings (`GEMINI_MODEL`, `CHAT_RATE_LIMIT_PER_MINUTE`,
 `CHAT_GLOBAL_RATE_LIMIT_PER_MINUTE`) are passed through from the script's environment, and one
 left unset keeps the value already on the function, so a CI re-run never reverts an override set
-by hand. `AI_CONSOLE_KEY` (optional) is set on the function by hand and kept the same way: with it,
-each answer also sends its model and token counts, never any text, to AI Console
-(`https://ai.brcornelius.com`), Brian's tracker of AI spend. The script also caps the function's reserved concurrency (default 2): the rate limit is
-in-memory per instance, so that bounds how far the real ceiling can exceed the configured one.
+by hand. `AI_CONSOLE_KEY` (optional) is set on the function by hand and kept the same way: with
+it, each answer also sends its model and token counts, never any text, to AI Console
+(`https://ai.brcornelius.com`), Brian's tracker of AI spend; a new `GEMINI_MODEL` needs a price
+row there to show in dollars. The script also caps the function's reserved concurrency (default
+2): the rate limit is in-memory per instance, so that bounds how far the real ceiling can exceed the configured one.
 
 **Keeping deploys green**: every deploy path runs the same lint → typecheck → test → build gate
 that [`ci.yml`](./.github/workflows/ci.yml) runs on every pull request — `amplify.yml` lints and

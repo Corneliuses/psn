@@ -56,6 +56,37 @@ describe('createGeminiClient usage', () => {
     expect(seen).toHaveLength(1);
   });
 
+  it('still reports a blocked reply, and skips a call with nothing used', async () => {
+    const seen: GeminiUsage[] = [];
+    const reportUsage = async (usage: GeminiUsage) => {
+      seen.push(usage);
+    };
+    const blocked = createGeminiClient({
+      apiKey: 'k',
+      fetch: (async () => jsonResponse({ promptFeedback: { blockReason: 'SAFETY' }, usageMetadata: { promptTokenCount: 9 } })) as unknown as typeof fetch,
+      reportUsage,
+    });
+    await blocked.generate('sys', [{ role: 'user', parts: [{ text: 'hi' }] }]);
+    const empty = createGeminiClient({
+      apiKey: 'k',
+      fetch: (async () => jsonResponse({ candidates: [{ content: { parts: [{ text: '{"answer":"hi"}' }] } }] })) as unknown as typeof fetch,
+      reportUsage,
+    });
+    await empty.generate('sys', [{ role: 'user', parts: [{ text: 'hi' }] }]);
+    expect(seen).toEqual([{ model: 'gemini-3.8-flash', inputTokens: 9, outputTokens: 0, searches: 0 }]);
+  });
+
+  it('does not report an error response, which Google does not bill', async () => {
+    const reportUsage = vi.fn(async () => {});
+    const client = createGeminiClient({
+      apiKey: 'k',
+      fetch: (async () => jsonResponse({ error: {} }, 429)) as unknown as typeof fetch,
+      reportUsage,
+    });
+    await expect(client.generate('sys', [{ role: 'user', parts: [{ text: 'hi' }] }])).rejects.toThrow('429');
+    expect(reportUsage).not.toHaveBeenCalled();
+  });
+
   it('a failing reporter never changes the answer', async () => {
     const client = createGeminiClient({
       apiKey: 'k',

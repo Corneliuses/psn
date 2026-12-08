@@ -19,7 +19,8 @@ RUN pnpm --filter site build && pnpm --filter chat-server build
 #
 # Runtime configuration (see server/src/index.ts and the README):
 #   GEMINI_API_KEY    required — set it as a secret on the service, never bake it in
-#   GEMINI_MODEL      optional model override
+#   GEMINI_MODEL      optional model override (a new model needs a price row in AI Console)
+#   AI_CONSOLE_KEY    optional — reports token counts (never text) to ai.brcornelius.com
 #   CHAT_TRUST_PROXY  "1" only when the host's ingress appends the caller to
 #                     X-Forwarded-For (Cloud Run does); otherwise the rate limit
 #                     keys on the socket address so the header can't be forged
