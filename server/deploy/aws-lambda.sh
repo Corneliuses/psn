@@ -222,8 +222,20 @@ if [ -n "$AMPLIFY_APP_ID" ]; then
   PROD_BRANCH="${PROD_BRANCH:-$(aws amplify get-app --app-id "$AMPLIFY_APP_ID" --query 'app.productionBranch.branchName' --output text)}"
   [ "$PROD_BRANCH" != "None" ] || PROD_BRANCH=main
   log "Starting a release build of branch $PROD_BRANCH"
-  aws amplify start-job --app-id "$AMPLIFY_APP_ID" --branch-name "$PROD_BRANCH" --job-type RELEASE \
-    --query 'jobSummary.{jobId:jobId,status:status}' --output table
+  # A push to main also starts Amplify's own build of the same commit, so a
+  # build is often already pending or running; that one carries the site
+  # change, and the function URL is stable, so it is not a failure.
+  if ! START_OUT="$(aws amplify start-job --app-id "$AMPLIFY_APP_ID" --branch-name "$PROD_BRANCH" --job-type RELEASE \
+    --query 'jobSummary.{jobId:jobId,status:status}' --output table 2>&1)"; then
+    if grep -q "already have pending or running jobs" <<<"$START_OUT"; then
+      echo "A build of $PROD_BRANCH is already pending or running; not starting another."
+    else
+      echo "$START_OUT" >&2
+      exit 1
+    fi
+  else
+    echo "$START_OUT"
+  fi
   echo "The help desk goes live on the site when that build finishes."
 fi
 
