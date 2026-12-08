@@ -8,7 +8,8 @@
  * left running; it never throws and never changes the answer.
  */
 
-export const AI_CONSOLE_ENDPOINT = 'https://ai.brcornelius.com/ingest/v1/events';
+// Not ai.brcornelius.com: Cloudflare's Bot Fight Mode on that zone challenges server requests from AWS, Vercel and Google.
+export const AI_CONSOLE_ENDPOINT = 'https://ai-console.brcornelius.workers.dev/ingest/v1/events';
 
 export interface GeminiUsage {
   model: string;
