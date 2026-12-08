@@ -4,7 +4,7 @@
     "key": "dad",
     "displayName": "Dad"
   },
-  "capturedAt": "2026-12-08T00:19:30.894Z",
+  "capturedAt": "2026-12-08T22:12:50.088Z",
   "playedTitles": [
     {
       "titleId": "CUSA00001_00",
@@ -1617,11 +1617,11 @@
       "name": "Grand Theft Auto VI",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
       "category": "ps5_native_game",
-      "playCount": 47,
-      "playDurationIso": "PT38H10M51S",
-      "playDurationMinutes": 2291,
+      "playCount": 52,
+      "playDurationIso": "PT42H52M59S",
+      "playDurationMinutes": 2573,
       "firstPlayed": "2026-11-19T05:00:26.320000Z",
-      "lastPlayed": "2026-12-07T17:57:23.810000Z"
+      "lastPlayed": "2026-12-08T18:01:06.790000Z"
     },
     {
       "titleId": "PPSA01576_00",
@@ -1661,11 +1661,11 @@
       "name": "YouTube",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/3017/wYAvR9akyRjDjy75S4zCLAGi.png",
       "category": "ps5_native_media_app",
-      "playCount": 404,
+      "playCount": 405,
       "playDurationIso": "PT166H53M51S",
       "playDurationMinutes": 10014,
       "firstPlayed": "2023-07-19T15:49:49.690000Z",
-      "lastPlayed": "2026-12-07T14:31:19.320000Z"
+      "lastPlayed": "2026-12-08T06:13:36.760000Z"
     },
     {
       "titleId": "PPSA01768_00",
@@ -7013,7 +7013,7 @@
       "earnedTotal": 8,
       "progress": 11,
       "hasPlatinum": false,
-      "lastTrophyAt": "2026-12-07T17:51:47Z"
+      "lastTrophyAt": "2026-12-08T14:43:01Z"
     },
     {
       "npCommunicationId": "NPWR21143_00",
@@ -9243,8 +9243,8 @@
       "platform": "PS5",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR48045_00/9a029220-d08b-482b-80a7-d12dccceae55.png",
       "defined": {
-        "bronze": 24,
-        "silver": 17,
+        "bronze": 33,
+        "silver": 19,
         "gold": 4,
         "platinum": 1
       },
@@ -9255,7 +9255,7 @@
         "platinum": 0
       },
       "earnedTotal": 29,
-      "progress": 59,
+      "progress": 51,
       "hasPlatinum": false,
       "lastTrophyAt": "2026-07-08T18:07:11Z"
     },

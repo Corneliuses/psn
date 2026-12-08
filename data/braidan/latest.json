@@ -4,7 +4,7 @@
     "key": "braidan",
     "displayName": "Braidan"
   },
-  "capturedAt": "2026-12-08T00:19:31.816Z",
+  "capturedAt": "2026-12-08T22:12:51.223Z",
   "playedTitles": [
     {
       "titleId": "CUSA00079_00",
@@ -625,7 +625,7 @@
     {
       "titleId": "PPSA01922_00",
       "name": "Fortnite",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0318/71d9fb31e4023ff2e5be7b630773c794fea5de1b4315375f.png",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2822/9540e915e26a7168ee5dfc697d8fa756b6a6343b8969d6e5.png",
       "category": "ps5_native_game",
       "playCount": 9,
       "playDurationIso": "PT1H23M50S",
@@ -1364,11 +1364,11 @@
       "name": "Hela: of Mice & Magic",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0909/0310329028455a9a9c53905b78f86f5e61bf8bdb934b345c.png",
       "category": "ps5_native_game",
-      "playCount": 1,
+      "playCount": 2,
       "playDurationIso": "PT42M49S",
       "playDurationMinutes": 43,
       "firstPlayed": "2026-12-04T21:14:53.320000Z",
-      "lastPlayed": "2026-12-04T21:58:07.010000Z"
+      "lastPlayed": "2026-12-08T21:59:38.440000Z"
     },
     {
       "titleId": "PPSA26858_00",
@@ -4018,8 +4018,8 @@
       "platform": "PS5",
       "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR48045_00/9a029220-d08b-482b-80a7-d12dccceae55.png",
       "defined": {
-        "bronze": 24,
-        "silver": 17,
+        "bronze": 33,
+        "silver": 19,
         "gold": 4,
         "platinum": 1
       },
@@ -4030,7 +4030,7 @@
         "platinum": 0
       },
       "earnedTotal": 1,
-      "progress": 7,
+      "progress": 6,
       "hasPlatinum": false,
       "lastTrophyAt": "2026-01-10T16:53:44Z"
     },
