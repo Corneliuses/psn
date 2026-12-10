@@ -4,7 +4,7 @@
     "key": "dad",
     "displayName": "Dad"
   },
-  "capturedAt": "2026-12-08T22:12:50.088Z",
+  "capturedAt": "2026-12-10T01:16:54.271Z",
   "playedTitles": [
     {
       "titleId": "CUSA00001_00",
@@ -1617,11 +1617,11 @@
       "name": "Grand Theft Auto VI",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
       "category": "ps5_native_game",
-      "playCount": 52,
-      "playDurationIso": "PT42H52M59S",
-      "playDurationMinutes": 2573,
+      "playCount": 53,
+      "playDurationIso": "PT43H48M37S",
+      "playDurationMinutes": 2629,
       "firstPlayed": "2026-11-19T05:00:26.320000Z",
-      "lastPlayed": "2026-12-08T18:01:06.790000Z"
+      "lastPlayed": "2026-12-09T06:42:58.270000Z"
     },
     {
       "titleId": "PPSA01576_00",
@@ -1661,11 +1661,11 @@
       "name": "YouTube",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/3017/wYAvR9akyRjDjy75S4zCLAGi.png",
       "category": "ps5_native_media_app",
-      "playCount": 405,
-      "playDurationIso": "PT166H53M51S",
-      "playDurationMinutes": 10014,
+      "playCount": 407,
+      "playDurationIso": "PT166H56M7S",
+      "playDurationMinutes": 10016,
       "firstPlayed": "2023-07-19T15:49:49.690000Z",
-      "lastPlayed": "2026-12-08T06:13:36.760000Z"
+      "lastPlayed": "2026-12-09T06:45:38.680000Z"
     },
     {
       "titleId": "PPSA01768_00",
@@ -2968,13 +2968,13 @@
     {
       "titleId": "PPSA35889_00",
       "name": "NBA 2K27",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2913/4a31f711e2ff460cd44ad646983f36533278cea61f639be9.png",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0919/8a74b63abd198a9ca07d360a6e7fb9c579c87985fb6b2e95.png",
       "category": "ps5_native_game",
-      "playCount": 55,
-      "playDurationIso": "PT44H43M33S",
-      "playDurationMinutes": 2684,
+      "playCount": 57,
+      "playDurationIso": "PT45H34M39S",
+      "playDurationMinutes": 2735,
       "firstPlayed": "2026-10-19T04:01:05.910000Z",
-      "lastPlayed": "2026-12-07T15:09:42.370000Z"
+      "lastPlayed": "2026-12-09T05:47:06.790000Z"
     },
     {
       "titleId": "PPSA36327_00",
@@ -7013,7 +7013,7 @@
       "earnedTotal": 8,
       "progress": 11,
       "hasPlatinum": false,
-      "lastTrophyAt": "2026-12-08T14:43:01Z"
+      "lastTrophyAt": "2026-12-09T06:40:13Z"
     },
     {
       "npCommunicationId": "NPWR21143_00",

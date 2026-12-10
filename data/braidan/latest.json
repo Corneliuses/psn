@@ -4,7 +4,7 @@
     "key": "braidan",
     "displayName": "Braidan"
   },
-  "capturedAt": "2026-12-08T22:12:51.223Z",
+  "capturedAt": "2026-12-10T01:16:55.451Z",
   "playedTitles": [
     {
       "titleId": "CUSA00079_00",
@@ -625,7 +625,7 @@
     {
       "titleId": "PPSA01922_00",
       "name": "Fortnite",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/2822/9540e915e26a7168ee5dfc697d8fa756b6a6343b8969d6e5.png",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0318/71d9fb31e4023ff2e5be7b630773c794fea5de1b4315375f.png",
       "category": "ps5_native_game",
       "playCount": 9,
       "playDurationIso": "PT1H23M50S",
@@ -902,11 +902,11 @@
       "name": "The Stanley Parable: Ultra Deluxe",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202203/2023/eQVuMWucUXgz0WZpFyQVjFQc.png",
       "category": "ps5_native_game",
-      "playCount": 3,
+      "playCount": 4,
       "playDurationIso": "PT1H21M49S",
       "playDurationMinutes": 82,
       "firstPlayed": "2025-01-17T22:47:08.070000Z",
-      "lastPlayed": "2026-05-11T23:13:32.070000Z"
+      "lastPlayed": "2026-12-08T22:52:50.470000Z"
     },
     {
       "titleId": "PPSA06699_00",
@@ -1199,11 +1199,11 @@
       "name": "Smalland: Survive the Wilds",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202402/1310/2b01c5ea086ff23494e28e3edfabb295db55cf5b82148f7a.png",
       "category": "ps5_native_game",
-      "playCount": 1,
+      "playCount": 2,
       "playDurationIso": "PT1H36M40S",
       "playDurationMinutes": 97,
       "firstPlayed": "2026-12-06T12:06:34.950000Z",
-      "lastPlayed": "2026-12-06T13:45:07.290000Z"
+      "lastPlayed": "2026-12-09T21:56:44.360000Z"
     },
     {
       "titleId": "PPSA17597_00",
@@ -1365,10 +1365,10 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0909/0310329028455a9a9c53905b78f86f5e61bf8bdb934b345c.png",
       "category": "ps5_native_game",
       "playCount": 2,
-      "playDurationIso": "PT42M49S",
-      "playDurationMinutes": 43,
+      "playDurationIso": "PT1H34M48S",
+      "playDurationMinutes": 95,
       "firstPlayed": "2026-12-04T21:14:53.320000Z",
-      "lastPlayed": "2026-12-08T21:59:38.440000Z"
+      "lastPlayed": "2026-12-08T22:52:48.070000Z"
     },
     {
       "titleId": "PPSA26858_00",
@@ -4046,15 +4046,15 @@
         "platinum": 0
       },
       "earned": {
-        "bronze": 2,
+        "bronze": 3,
         "silver": 0,
         "gold": 0,
         "platinum": 0
       },
-      "earnedTotal": 2,
-      "progress": 4,
+      "earnedTotal": 3,
+      "progress": 6,
       "hasPlatinum": false,
-      "lastTrophyAt": "2026-12-04T21:46:49Z"
+      "lastTrophyAt": "2026-12-08T22:27:18Z"
     },
     {
       "npCommunicationId": "NPWR48506_00",
