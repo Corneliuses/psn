@@ -54,7 +54,7 @@ export const grandTheftAutoVi: Companion = {
       items: [
         { term: 'L2 and R2', detail: 'Hold L2 to aim, R2 to fire.' },
         { term: 'While aiming', detail: 'Triangle quick-swaps weapons, D-pad left switches shoulder, and D-pad up and down change scope zoom.' },
-        { term: 'Silent takedown: Square', detail: 'From behind, unseen. Non-lethal takedowns also keep your Criminal Profile clean.' },
+        { term: 'Silent takedown: Square', detail: 'Non-lethal takedowns also keep your Criminal Profile at Professional.' },
         { term: 'Fists', detail: 'Hold L2 to lock on, Square to punch, hold Square for a heavy hit, hold Cross to block, and tap Cross just before a hit to dodge.' },
         { term: 'Throwables', detail: 'Hold R1 to quick-throw your last explosive.' },
       ],
@@ -126,7 +126,7 @@ export const grandTheftAutoVi: Companion = {
       rows: [
         { id: 'stunts', cells: { trophy: 'Cunning Stunts', task: 'Stunts completed, out of 397', target: 250, tier: 'Silver' } },
         { id: 'scans', cells: { trophy: 'You WAiNKer!', task: 'Locations scanned with WAiNK, out of 108', target: 100, tier: 'Silver' } },
-        { id: 'vaults', cells: { trophy: 'Maximum Withdrawal', task: 'Bank vaults robbed with a clean escape, out of 8', target: 5, tier: 'Silver' } },
+        { id: 'vaults', cells: { trophy: 'Maximum Withdrawal', task: 'Bank vaults robbed and escaped from, out of 8', target: 5, tier: 'Silver' } },
         { id: 'strangers', cells: { trophy: 'Strangers & Freaks', task: 'Stranger mission strands finished', target: 8, tier: 'Silver' } },
         { id: 'cards', cells: { trophy: 'Don’t Touch My Deck', task: 'Collectible card sets completed, out of 18', target: 3, tier: 'Silver' } },
         { id: 'actions', cells: { trophy: 'Actions Speak Louder', task: 'Actions that move your Criminal Profile', target: 500, tier: 'Bronze' } },
@@ -225,7 +225,7 @@ export const grandTheftAutoVi: Companion = {
     },
     {
       title: 'Where the sources disagree',
-      body: 'Missables: PowerPyx lists none, but Output Lag says Lucia’s balcony meditation after the mission Down to Earth cannot be done later and counts toward Positive Mental Attitude, so do it when it comes up. Switching character: guides agree it is on R1 from the partner menu (hold D-pad right) but not on which early mission unlocks it. Rides: Red Bull describes the RydeMe app with a $100 skip, Output Lag describes calling a taxi from your contacts. Platinum difficulty is rated 4 out of 10 by one guide and 7 by another. Trust the game over this page and fix the page.',
+      body: 'Missables: PowerPyx lists none, but Output Lag says Lucia’s balcony meditation after the mission Down to Earth cannot be done later and counts toward Positive Mental Attitude, so do it when it comes up. Switching character: guides agree it is on R1 from the partner menu (hold D-pad right) but not on which early mission unlocks it. Rides: Red Bull describes the RydeMe app with a $100 skip, Output Lag describes calling a taxi from your contacts. Trust the game over this page and fix the page.',
     },
     {
       title: 'Only one of us has it so far',
