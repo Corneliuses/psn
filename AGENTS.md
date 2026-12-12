@@ -16,6 +16,7 @@ psn/
 ├── test/           # Vitest suites, one file per module
 ├── site/           # Vite + React + TS static site — reads src/stats and data/*/latest.json only
 │   ├── public/     # App icon set (favicon.ico, icon.svg, PNGs, manifest.json) — generated, committed
+│   ├── deploy/     # amplify-rules.sh — applies amplify-rules.json (the SPA rewrite) to the Amplify app
 │   ├── scripts/    # make-icon.ts — draws the "PlayStation corn" icon from theme.css tokens, renders the set
 │   └── src/
 │       ├── styles/     # theme.css — CSS-first Tailwind 4 `@theme` design tokens (single source of truth)
@@ -97,7 +98,7 @@ The help desk's API, package name `chat-server`. Run via `pnpm --filter chat-ser
 
 The Vite dev server proxies `/api` to :8787, so `pnpm --filter site dev` alongside it gives the full help desk locally. The server's tests use a fake Gemini client and an injected `fetch` — they never need a key or the network, same rule as the root package.
 
-**Hosting**: the site is static on Amplify, so the server is deployed separately as an AWS Lambda function behind a public function URL by `server/deploy/aws-lambda.sh` (run by the `Deploy chat server` workflow on pushes to `main` touching `server/`). The site reaches it through `VITE_CHAT_API_URL`, which the script sets on the Amplify app; the Lambda's `CHAT_ALLOWED_ORIGIN` lists the site's domains. Changing the API's URL shape or CORS behaviour means revisiting both ends of that link. The `Dockerfile` is the alternative single-container deploy and stays buildable (CI's `docker-build` job enforces it). Every deploy path (`amplify.yml`, `deploy-server.yml`) runs the same lint → typecheck → test → build gate as CI before shipping; keep them in step with `ci.yml` when the gate changes.
+**Hosting**: the site is static on Amplify, so the server is deployed separately as an AWS Lambda function behind a public function URL by `server/deploy/aws-lambda.sh` (run by the `Deploy chat server` workflow on pushes to `main` touching `server/`). The site reaches it through `VITE_CHAT_API_URL`, which the script sets on the Amplify app; the Lambda's `CHAT_ALLOWED_ORIGIN` lists the site's domains. Changing the API's URL shape or CORS behaviour means revisiting both ends of that link. The SPA rewrite that makes every route answer `index.html` with a 200 is an Amplify app setting kept in `site/amplify-rules.json` and applied by `site/deploy/amplify-rules.sh` (the `Apply site rewrite rules` workflow); a new route needs no rule change, but a new static file extension in `site/public` must be added to the rule's exclusion list, which `site/src/amplify-rules.test.ts` enforces. The `Dockerfile` is the alternative single-container deploy and stays buildable (CI's `docker-build` job enforces it). Every deploy path (`amplify.yml`, `deploy-server.yml`) runs the same lint → typecheck → test → build gate as CI before shipping; keep them in step with `ci.yml` when the gate changes.
 
 ## Architecture Rules
 
