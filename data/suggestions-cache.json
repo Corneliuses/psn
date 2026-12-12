@@ -217,6 +217,15 @@
     "genres": [],
     "checkedAt": "2026-07-24T12:30:47.007Z"
   },
+  "bioshock infinite: legacy edition": {
+    "rawgId": 42301,
+    "matchedName": "Bioshock Infinite: Clash in the Clouds",
+    "genres": [
+      "Shooter",
+      "Action"
+    ],
+    "checkedAt": "2026-12-12T03:57:19.104Z"
+  },
   "bioshock infinite: the complete edition": {
     "rawgId": 42301,
     "matchedName": "Bioshock Infinite: Clash in the Clouds",
@@ -225,6 +234,15 @@
       "Action"
     ],
     "checkedAt": "2026-07-24T12:30:47.007Z"
+  },
+  "bioshock: legacy collection": {
+    "rawgId": 1314,
+    "matchedName": "BioShock: The Collection",
+    "genres": [
+      "Shooter",
+      "Action"
+    ],
+    "checkedAt": "2026-12-12T03:57:19.104Z"
   },
   "bioshock: the collection": {
     "rawgId": 1314,
