@@ -1,0 +1,53 @@
+name: Apply site rewrite rules
+
+# Applies site/amplify-rules.json as the Amplify app's custom rewrite rules —
+# see site/deploy/amplify-rules.sh for what the rule does and why it lives in
+# the repo. Then checks a deep link on the production branch answers 200.
+#
+# Runs on every push to main that touches the rules, and on demand. Needs:
+#   secrets: AWS_ACCESS_KEY_ID, AWS_SECRET_ACCESS_KEY
+#   vars:    AWS_REGION, AMPLIFY_APP_ID
+# (the same ones the Deploy chat server workflow uses).
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/amplify-rules.json'
+      - 'site/deploy/amplify-rules.sh'
+      - '.github/workflows/deploy-site-rules.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-site-rules
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check deploy configuration
+        if: ${{ vars.AWS_REGION == '' || vars.AMPLIFY_APP_ID == '' }}
+        run: |
+          echo "::error::Set the AWS_REGION and AMPLIFY_APP_ID repository variables (Settings → Secrets and variables → Actions)."
+          exit 1
+
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: ${{ vars.AWS_REGION }}
+
+      - name: Apply rewrite rules
+        env:
+          AWS_REGION: ${{ vars.AWS_REGION }}
+          AMPLIFY_APP_ID: ${{ vars.AMPLIFY_APP_ID }}
+        run: |
+          BRANCH="$(aws amplify get-app --app-id "$AMPLIFY_APP_ID" --query 'app.productionBranch.branchName' --output text)"
+          site/deploy/amplify-rules.sh --amplify-app "$AMPLIFY_APP_ID" \
+            --check "https://${BRANCH}.${AMPLIFY_APP_ID}.amplifyapp.com/help"

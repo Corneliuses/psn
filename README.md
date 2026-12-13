@@ -168,6 +168,15 @@ it, each answer also sends its model and token counts, never any text, to AI Con
 row there to show in dollars. The script also caps the function's reserved concurrency (default
 2): the rate limit is in-memory per instance, so that bounds how far the real ceiling can exceed the configured one.
 
+**Deep links**: the site is a single-page app, so Amplify must answer every route (`/help`, `/dad`,
+`/together/<slug>`, …) with `index.html` and a **200**. That rewrite is an Amplify app setting, kept in
+[`site/amplify-rules.json`](./site/amplify-rules.json) and applied by
+[`site/deploy/amplify-rules.sh`](./site/deploy/amplify-rules.sh) (idempotent; `--check <url>` then
+confirms a deep link answers 200). The [`Apply site rewrite rules`](./.github/workflows/deploy-site-rules.yml)
+workflow runs it on every push to `main` that changes the rules, with the same AWS secrets and
+variables as the chat-server deploy. Change the rules in the file, not in the Amplify console, or the
+next run puts them back.
+
 **Keeping deploys green**: every deploy path runs the same lint → typecheck → test → build gate
 that [`ci.yml`](./.github/workflows/ci.yml) runs on every pull request — `amplify.yml` lints and
 typechecks `site/` before bundling it, `deploy-server.yml` lints and typechecks `server/` before
