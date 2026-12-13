@@ -4,7 +4,7 @@
     "key": "braidan",
     "displayName": "Braidan"
   },
-  "capturedAt": "2026-12-12T03:57:16.499Z",
+  "capturedAt": "2026-12-13T02:33:45.507Z",
   "playedTitles": [
     {
       "titleId": "CUSA00079_00",
@@ -715,11 +715,11 @@
       "name": "Marvel's Spider-Man 2",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1219/1c7b75d8ed9271516546560d219ad0b22ee0a263b4537bd8.png",
       "category": "ps5_native_game",
-      "playCount": 69,
+      "playCount": 70,
       "playDurationIso": "PT86H46M28S",
       "playDurationMinutes": 5206,
       "firstPlayed": "2025-12-05T21:40:43.910000Z",
-      "lastPlayed": "2026-12-02T21:12:58.760000Z"
+      "lastPlayed": "2026-12-12T18:27:37.460000Z"
     },
     {
       "titleId": "PPSA03098_00",
@@ -1364,11 +1364,11 @@
       "name": "Hela: of Mice & Magic",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202609/0909/0310329028455a9a9c53905b78f86f5e61bf8bdb934b345c.png",
       "category": "ps5_native_game",
-      "playCount": 2,
-      "playDurationIso": "PT1H34M48S",
-      "playDurationMinutes": 95,
+      "playCount": 3,
+      "playDurationIso": "PT2H15M2S",
+      "playDurationMinutes": 135,
       "firstPlayed": "2026-12-04T21:14:53.320000Z",
-      "lastPlayed": "2026-12-08T22:52:48.070000Z"
+      "lastPlayed": "2026-12-12T18:27:32.650000Z"
     },
     {
       "titleId": "PPSA26858_00",
@@ -2778,7 +2778,7 @@
       "earnedTotal": 25,
       "progress": 61,
       "hasPlatinum": false,
-      "lastTrophyAt": "2026-12-02T21:07:45Z"
+      "lastTrophyAt": "2026-12-12T19:00:34Z"
     },
     {
       "npCommunicationId": "NPWR23684_00",
@@ -4046,15 +4046,15 @@
         "platinum": 0
       },
       "earned": {
-        "bronze": 3,
+        "bronze": 4,
         "silver": 0,
         "gold": 0,
         "platinum": 0
       },
-      "earnedTotal": 3,
-      "progress": 6,
+      "earnedTotal": 4,
+      "progress": 8,
       "hasPlatinum": false,
-      "lastTrophyAt": "2026-12-08T22:27:18Z"
+      "lastTrophyAt": "2026-12-12T17:49:05Z"
     },
     {
       "npCommunicationId": "NPWR48506_00",

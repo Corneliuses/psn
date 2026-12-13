@@ -4,7 +4,7 @@
     "key": "dad",
     "displayName": "Dad"
   },
-  "capturedAt": "2026-12-12T03:57:15.812Z",
+  "capturedAt": "2026-12-13T02:33:44.672Z",
   "playedTitles": [
     {
       "titleId": "CUSA00001_00",
@@ -1617,11 +1617,11 @@
       "name": "Grand Theft Auto VI",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
       "category": "ps5_native_game",
-      "playCount": 61,
-      "playDurationIso": "PT46H18M48S",
-      "playDurationMinutes": 2779,
+      "playCount": 64,
+      "playDurationIso": "PT48H56M7S",
+      "playDurationMinutes": 2936,
       "firstPlayed": "2026-11-19T05:00:26.320000Z",
-      "lastPlayed": "2026-12-11T21:32:21.980000Z"
+      "lastPlayed": "2026-12-12T23:58:12.930000Z"
     },
     {
       "titleId": "PPSA01576_00",
@@ -2715,7 +2715,7 @@
     {
       "titleId": "PPSA21669_00",
       "name": "Marvel Rivals",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/1907/24cf4a281a9234c6f7648246bec9a2ceeec9dd6bbc4910b2.png",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1107/fe2a6951bfabac304f81728775e93d520da5f5eb8355d685.png",
       "category": "ps5_native_game",
       "playCount": 1,
       "playDurationIso": "PT11M34S",
@@ -2970,11 +2970,11 @@
       "name": "NBA 2K27",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0919/8a74b63abd198a9ca07d360a6e7fb9c579c87985fb6b2e95.png",
       "category": "ps5_native_game",
-      "playCount": 67,
-      "playDurationIso": "PT47H50M19S",
-      "playDurationMinutes": 2870,
+      "playCount": 69,
+      "playDurationIso": "PT48H37M20S",
+      "playDurationMinutes": 2917,
       "firstPlayed": "2026-10-19T04:01:05.910000Z",
-      "lastPlayed": "2026-12-12T03:46:10.460000Z"
+      "lastPlayed": "2026-12-13T00:07:57.680000Z"
     },
     {
       "titleId": "PPSA36327_00",
@@ -7013,7 +7013,7 @@
       "earnedTotal": 8,
       "progress": 11,
       "hasPlatinum": false,
-      "lastTrophyAt": "2026-12-11T21:30:09Z"
+      "lastTrophyAt": "2026-12-12T23:54:20Z"
     },
     {
       "npCommunicationId": "NPWR21143_00",
