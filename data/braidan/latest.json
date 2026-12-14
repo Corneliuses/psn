@@ -4,7 +4,7 @@
     "key": "braidan",
     "displayName": "Braidan"
   },
-  "capturedAt": "2026-12-13T02:33:45.507Z",
+  "capturedAt": "2026-12-14T02:20:32.647Z",
   "playedTitles": [
     {
       "titleId": "CUSA00079_00",
@@ -803,11 +803,11 @@
       "name": "Goat Simulator 3",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202204/0413/FSpxZI2qYcriljLKCTnyAvcQ.png",
       "category": "ps5_native_game",
-      "playCount": 97,
-      "playDurationIso": "PT102H41M15S",
-      "playDurationMinutes": 6161,
+      "playCount": 98,
+      "playDurationIso": "PT103H4M53S",
+      "playDurationMinutes": 6185,
       "firstPlayed": "2025-12-13T20:10:07.960000Z",
-      "lastPlayed": "2026-11-14T21:28:05.750000Z"
+      "lastPlayed": "2026-12-13T14:42:33.680000Z"
     },
     {
       "titleId": "PPSA04476_00",
@@ -902,11 +902,11 @@
       "name": "The Stanley Parable: Ultra Deluxe",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202203/2023/eQVuMWucUXgz0WZpFyQVjFQc.png",
       "category": "ps5_native_game",
-      "playCount": 4,
+      "playCount": 6,
       "playDurationIso": "PT1H21M49S",
       "playDurationMinutes": 82,
       "firstPlayed": "2025-01-17T22:47:08.070000Z",
-      "lastPlayed": "2026-12-08T22:52:50.470000Z"
+      "lastPlayed": "2026-12-13T19:58:45.490000Z"
     },
     {
       "titleId": "PPSA06699_00",
@@ -1320,11 +1320,11 @@
       "name": "NBA BOUNCE",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2715/32a9405d4eeda54216f93c2a41213866d67c2c6e8719b3a9.png",
       "category": "ps5_native_game",
-      "playCount": 3,
-      "playDurationIso": "PT3H26S",
-      "playDurationMinutes": 180,
+      "playCount": 5,
+      "playDurationIso": "PT4H14M43S",
+      "playDurationMinutes": 255,
       "firstPlayed": "2026-11-15T19:02:44.120000Z",
-      "lastPlayed": "2026-12-02T20:45:15.450000Z"
+      "lastPlayed": "2026-12-13T19:58:58.960000Z"
     },
     {
       "titleId": "PPSA25153_00",
@@ -4112,15 +4112,15 @@
         "platinum": 1
       },
       "earned": {
-        "bronze": 8,
-        "silver": 1,
-        "gold": 0,
+        "bronze": 12,
+        "silver": 2,
+        "gold": 1,
         "platinum": 0
       },
-      "earnedTotal": 9,
-      "progress": 12,
+      "earnedTotal": 15,
+      "progress": 28,
       "hasPlatinum": false,
-      "lastTrophyAt": "2026-11-21T19:06:34Z"
+      "lastTrophyAt": "2026-12-13T13:58:45Z"
     },
     {
       "npCommunicationId": "NPWR49606_00",

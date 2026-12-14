@@ -26,22 +26,16 @@
         "released": "2022-02-25"
       },
       {
-        "name": "Resident Evil Code: Veronica",
-        "rawgId": 40841,
-        "rating": 94,
-        "released": "2000-02-03"
-      },
-      {
         "name": "Grand Theft Auto: Vice City",
         "rawgId": 430,
         "rating": 94,
         "released": "2002-10-27"
       },
       {
-        "name": "Quake",
-        "rawgId": 54491,
+        "name": "Resident Evil Code: Veronica",
+        "rawgId": 40841,
         "rating": 94,
-        "released": "1996-06-22"
+        "released": "2000-02-03"
       },
       {
         "name": "BioShock Infinite",
@@ -60,6 +54,12 @@
         "rawgId": 5679,
         "rating": 94,
         "released": "2011-11-11"
+      },
+      {
+        "name": "Quake",
+        "rawgId": 54491,
+        "rating": 94,
+        "released": "1996-06-22"
       }
     ],
     "Adventure": [
@@ -193,7 +193,7 @@
     "Indie"
   ],
   "metadata": {
-    "generated_at": "2026-12-13T02:33:50.567Z",
+    "generated_at": "2026-12-14T02:20:36.999Z",
     "rawg_base_url": "https://rawg.io",
     "attribution": "Data from RAWG.io",
     "build": "v0.1.0"
