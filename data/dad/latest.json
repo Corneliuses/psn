@@ -4,7 +4,7 @@
     "key": "dad",
     "displayName": "Dad"
   },
-  "capturedAt": "2026-12-15T08:17:13.233Z",
+  "capturedAt": "2026-12-16T04:56:13.306Z",
   "playedTitles": [
     {
       "titleId": "CUSA00001_00",
@@ -1617,11 +1617,11 @@
       "name": "Grand Theft Auto VI",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png",
       "category": "ps5_native_game",
-      "playCount": 71,
-      "playDurationIso": "PT52H8M16S",
-      "playDurationMinutes": 3128,
+      "playCount": 74,
+      "playDurationIso": "PT60H31M53S",
+      "playDurationMinutes": 3632,
       "firstPlayed": "2026-11-19T05:00:26.320000Z",
-      "lastPlayed": "2026-12-15T06:47:03.150000Z"
+      "lastPlayed": "2026-12-15T18:38:14.720000Z"
     },
     {
       "titleId": "PPSA01576_00",
@@ -1662,8 +1662,8 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202009/3017/wYAvR9akyRjDjy75S4zCLAGi.png",
       "category": "ps5_native_media_app",
       "playCount": 414,
-      "playDurationIso": "PT167H35M23S",
-      "playDurationMinutes": 10055,
+      "playDurationIso": "PT168H49M34S",
+      "playDurationMinutes": 10130,
       "firstPlayed": "2023-07-19T15:49:49.690000Z",
       "lastPlayed": "2026-12-15T04:07:37.540000Z"
     },
@@ -2970,11 +2970,11 @@
       "name": "NBA 2K27",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0919/8a74b63abd198a9ca07d360a6e7fb9c579c87985fb6b2e95.png",
       "category": "ps5_native_game",
-      "playCount": 74,
-      "playDurationIso": "PT51H8M24S",
-      "playDurationMinutes": 3068,
+      "playCount": 76,
+      "playDurationIso": "PT57H52M45S",
+      "playDurationMinutes": 3473,
       "firstPlayed": "2026-10-19T04:01:05.910000Z",
-      "lastPlayed": "2026-12-15T05:16:54.450000Z"
+      "lastPlayed": "2026-12-15T18:38:08.210000Z"
     },
     {
       "titleId": "PPSA36327_00",
@@ -7013,7 +7013,7 @@
       "earnedTotal": 8,
       "progress": 11,
       "hasPlatinum": false,
-      "lastTrophyAt": "2026-12-15T06:39:40Z"
+      "lastTrophyAt": "2026-12-15T18:46:38Z"
     },
     {
       "npCommunicationId": "NPWR21143_00",
