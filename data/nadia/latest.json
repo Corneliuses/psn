@@ -4,7 +4,7 @@
     "key": "nadia",
     "displayName": "Nadia"
   },
-  "capturedAt": "2026-12-17T17:04:18.858Z",
+  "capturedAt": "2026-12-18T16:36:55.337Z",
   "playedTitles": [
     {
       "titleId": "CUSA00079_00",
@@ -375,10 +375,10 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202204/0413/FSpxZI2qYcriljLKCTnyAvcQ.png",
       "category": "ps5_native_game",
       "playCount": 2,
-      "playDurationIso": "PT33H55M16S",
-      "playDurationMinutes": 2035,
+      "playDurationIso": "PT36H30M33S",
+      "playDurationMinutes": 2191,
       "firstPlayed": "2026-05-28T16:05:59.690000Z",
-      "lastPlayed": "2026-12-13T14:42:33.680000Z"
+      "lastPlayed": "2026-12-18T15:46:26.820000Z"
     },
     {
       "titleId": "PPSA05398_00",
@@ -2163,6 +2163,28 @@
       "progress": 2,
       "hasPlatinum": false,
       "lastTrophyAt": "2026-11-14T13:10:53Z"
+    },
+    {
+      "npCommunicationId": "NPWR59167_00",
+      "name": "NBA 2K27",
+      "platform": "PS5",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59167_00/359b16a0-ff4e-42cc-9851-c43dee73b5dd.png",
+      "defined": {
+        "bronze": 38,
+        "silver": 7,
+        "gold": 3,
+        "platinum": 1
+      },
+      "earned": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTotal": 0,
+      "progress": 0,
+      "hasPlatinum": false,
+      "lastTrophyAt": "2026-12-18T02:39:20Z"
     }
   ]
 }

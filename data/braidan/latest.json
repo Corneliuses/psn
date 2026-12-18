@@ -4,7 +4,7 @@
     "key": "braidan",
     "displayName": "Braidan"
   },
-  "capturedAt": "2026-12-17T17:04:18.159Z",
+  "capturedAt": "2026-12-18T16:36:54.561Z",
   "playedTitles": [
     {
       "titleId": "CUSA00079_00",
@@ -803,11 +803,11 @@
       "name": "Goat Simulator 3",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202204/0413/FSpxZI2qYcriljLKCTnyAvcQ.png",
       "category": "ps5_native_game",
-      "playCount": 98,
-      "playDurationIso": "PT103H4M53S",
-      "playDurationMinutes": 6185,
+      "playCount": 103,
+      "playDurationIso": "PT107H37M13S",
+      "playDurationMinutes": 6457,
       "firstPlayed": "2025-12-13T20:10:07.960000Z",
-      "lastPlayed": "2026-12-13T14:42:33.680000Z"
+      "lastPlayed": "2026-12-18T15:46:26.820000Z"
     },
     {
       "titleId": "PPSA04476_00",
@@ -1272,6 +1272,17 @@
       "lastPlayed": "2026-07-16T14:07:53.410000Z"
     },
     {
+      "titleId": "PPSA20914_00",
+      "name": "3on3 Freestyle",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/1506/bd9e3d1f616ec33d4bc34b7a0258d4155d7270a0b0ae934f.png",
+      "category": "ps5_native_game",
+      "playCount": 1,
+      "playDurationIso": "PT7M7S",
+      "playDurationMinutes": 7,
+      "firstPlayed": "2026-12-18T01:37:56.060000Z",
+      "lastPlayed": "2026-12-18T01:45:53.170000Z"
+    },
+    {
       "titleId": "PPSA21564_00",
       "name": "ASTRO BOT",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/8f15268257b878597757fcc5f2c9545840867bc71fc863b1.png",
@@ -1320,11 +1331,11 @@
       "name": "NBA BOUNCE",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2715/32a9405d4eeda54216f93c2a41213866d67c2c6e8719b3a9.png",
       "category": "ps5_native_game",
-      "playCount": 5,
+      "playCount": 6,
       "playDurationIso": "PT5H50M",
       "playDurationMinutes": 350,
       "firstPlayed": "2026-11-15T19:02:44.120000Z",
-      "lastPlayed": "2026-12-13T21:34:29.780000Z"
+      "lastPlayed": "2026-12-18T15:46:29.240000Z"
     },
     {
       "titleId": "PPSA25153_00",
@@ -1501,6 +1512,17 @@
       "playDurationMinutes": 30,
       "firstPlayed": "2026-11-01T16:11:11.150000Z",
       "lastPlayed": "2026-11-15T19:02:42.160000Z"
+    },
+    {
+      "titleId": "PPSA35889_00",
+      "name": "NBA 2K27",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0919/8a74b63abd198a9ca07d360a6e7fb9c579c87985fb6b2e95.png",
+      "category": "ps5_native_game",
+      "playCount": 2,
+      "playDurationIso": "PT45M20S",
+      "playDurationMinutes": 45,
+      "firstPlayed": "2026-12-18T01:45:58.470000Z",
+      "lastPlayed": "2026-12-18T02:41:23.430000Z"
     }
   ],
   "trophyTitles": [
@@ -3013,14 +3035,14 @@
       },
       "earned": {
         "bronze": 21,
-        "silver": 3,
-        "gold": 2,
+        "silver": 4,
+        "gold": 3,
         "platinum": 0
       },
-      "earnedTotal": 26,
-      "progress": 31,
+      "earnedTotal": 28,
+      "progress": 38,
       "hasPlatinum": false,
-      "lastTrophyAt": "2026-11-13T23:14:19Z"
+      "lastTrophyAt": "2026-12-18T14:55:11Z"
     },
     {
       "npCommunicationId": "NPWR27252_00",
@@ -3881,6 +3903,28 @@
       "lastTrophyAt": "2026-10-04T15:18:05Z"
     },
     {
+      "npCommunicationId": "NPWR42989_00",
+      "name": "3on3 Freestyle",
+      "platform": "PS5",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR42989_00/f93c8eea-cd97-4b9c-8880-2856bede4b66.png",
+      "defined": {
+        "bronze": 14,
+        "silver": 15,
+        "gold": 4,
+        "platinum": 1
+      },
+      "earned": {
+        "bronze": 1,
+        "silver": 1,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTotal": 2,
+      "progress": 4,
+      "hasPlatinum": false,
+      "lastTrophyAt": "2026-12-18T01:42:14Z"
+    },
+    {
       "npCommunicationId": "NPWR44317_00",
       "name": "Faaast Penguin",
       "platform": "PS5",
@@ -4319,6 +4363,28 @@
       "progress": 0,
       "hasPlatinum": false,
       "lastTrophyAt": "2026-11-01T16:11:14Z"
+    },
+    {
+      "npCommunicationId": "NPWR59167_00",
+      "name": "NBA 2K27",
+      "platform": "PS5",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR59167_00/359b16a0-ff4e-42cc-9851-c43dee73b5dd.png",
+      "defined": {
+        "bronze": 38,
+        "silver": 7,
+        "gold": 3,
+        "platinum": 1
+      },
+      "earned": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTotal": 1,
+      "progress": 1,
+      "hasPlatinum": false,
+      "lastTrophyAt": "2026-12-18T02:08:15Z"
     }
   ]
 }

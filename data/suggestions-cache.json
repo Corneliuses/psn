@@ -1,4 +1,15 @@
 {
+  "3on3 freestyle": {
+    "rawgId": 666,
+    "matchedName": "3on3 FreeStyle",
+    "genres": [
+      "Casual",
+      "Massively Multiplayer",
+      "Action",
+      "Sports"
+    ],
+    "checkedAt": "2026-12-18T16:36:55.845Z"
+  },
   "7 days to die - console edition": {
     "rawgId": 297207,
     "matchedName": "Stellaris: Console Edition",
