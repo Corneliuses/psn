@@ -4,7 +4,7 @@
     "key": "braidan",
     "displayName": "Braidan"
   },
-  "capturedAt": "2026-12-18T16:36:54.561Z",
+  "capturedAt": "2026-12-19T15:40:52.064Z",
   "playedTitles": [
     {
       "titleId": "CUSA00079_00",
@@ -121,11 +121,11 @@
       "name": "LEGO® Worlds",
       "imageUrl": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA02979_00/3/i_d38f9cbc8fec7c7a46f5905841846f01a194778f5d550a6e6b2a88a3e37adc50/i/icon0.png",
       "category": "ps4_game",
-      "playCount": 116,
-      "playDurationIso": "PT180H52M7S",
-      "playDurationMinutes": 10852,
+      "playCount": 117,
+      "playDurationIso": "PT181H23M6S",
+      "playDurationMinutes": 10883,
       "firstPlayed": "2024-08-29T11:44:21.390000Z",
-      "lastPlayed": "2026-10-17T23:17:23.290000Z"
+      "lastPlayed": "2026-12-18T18:27:54.780000Z"
     },
     {
       "titleId": "CUSA03293_00",
@@ -524,6 +524,17 @@
       "lastPlayed": "2025-09-21T17:11:01.040000Z"
     },
     {
+      "titleId": "PPSA01518_00",
+      "name": "Tom Clancy’s Rainbow Six® Extraction",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202105/1919/TQPQtelumFuvM4njKGjgJHQP.png",
+      "category": "ps5_native_game",
+      "playCount": 1,
+      "playDurationIso": "PT48M44S",
+      "playDurationMinutes": 49,
+      "firstPlayed": "2026-12-18T19:34:58.550000Z",
+      "lastPlayed": "2026-12-18T20:24:58.930000Z"
+    },
+    {
       "titleId": "PPSA01576_00",
       "name": "Avatar: Frontiers of Pandora™",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202306/0113/38ad0cc5b92af440d46ccebf5d1f271213d656684fce3385.png",
@@ -660,11 +671,11 @@
       "name": "Suicide Squad: Kill the Justice League",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202310/1017/927b473e6de3d838b418fddb52f9efb13f19cf4ee8c8dfed.png",
       "category": "ps5_native_game",
-      "playCount": 23,
-      "playDurationIso": "PT17H35M51S",
-      "playDurationMinutes": 1056,
+      "playCount": 24,
+      "playDurationIso": "PT17H55M9S",
+      "playDurationMinutes": 1075,
       "firstPlayed": "2026-02-21T05:55:54.420000Z",
-      "lastPlayed": "2026-10-30T21:44:11.130000Z"
+      "lastPlayed": "2026-12-18T17:52:57.580000Z"
     },
     {
       "titleId": "PPSA02223_00",
@@ -748,11 +759,11 @@
       "name": "Grand Theft Auto V (PlayStation®5)",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202202/2816/K6mmm89oNII1iI1aqaClO0wh.png",
       "category": "ps5_native_game",
-      "playCount": 31,
-      "playDurationIso": "PT39H1M10S",
-      "playDurationMinutes": 2341,
+      "playCount": 33,
+      "playDurationIso": "PT39H31M36S",
+      "playDurationMinutes": 2372,
       "firstPlayed": "2025-12-13T20:45:33.420000Z",
-      "lastPlayed": "2026-11-08T21:58:40.840000Z"
+      "lastPlayed": "2026-12-18T22:30:58.190000Z"
     },
     {
       "titleId": "PPSA03831_00",
@@ -803,11 +814,11 @@
       "name": "Goat Simulator 3",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202204/0413/FSpxZI2qYcriljLKCTnyAvcQ.png",
       "category": "ps5_native_game",
-      "playCount": 103,
-      "playDurationIso": "PT107H37M13S",
-      "playDurationMinutes": 6457,
+      "playCount": 105,
+      "playDurationIso": "PT108H42M23S",
+      "playDurationMinutes": 6522,
       "firstPlayed": "2025-12-13T20:10:07.960000Z",
-      "lastPlayed": "2026-12-18T15:46:26.820000Z"
+      "lastPlayed": "2026-12-19T15:23:38.280000Z"
     },
     {
       "titleId": "PPSA04476_00",
@@ -1177,11 +1188,11 @@
       "name": "7 Days to Die - Console Edition",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/1216/9023747aeb28e119f8a8fe3272a67ae5f5e19ba0f658aacd.png",
       "category": "ps5_native_game",
-      "playCount": 6,
-      "playDurationIso": "PT6H38M49S",
-      "playDurationMinutes": 399,
+      "playCount": 7,
+      "playDurationIso": "PT7H29M15S",
+      "playDurationMinutes": 449,
       "firstPlayed": "2026-11-01T14:23:12.390000Z",
-      "lastPlayed": "2026-11-07T19:29:39.510000Z"
+      "lastPlayed": "2026-12-18T17:32:35.610000Z"
     },
     {
       "titleId": "PPSA16833_00",
@@ -1332,10 +1343,10 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/2715/32a9405d4eeda54216f93c2a41213866d67c2c6e8719b3a9.png",
       "category": "ps5_native_game",
       "playCount": 6,
-      "playDurationIso": "PT5H50M",
-      "playDurationMinutes": 350,
+      "playDurationIso": "PT6H40M47S",
+      "playDurationMinutes": 401,
       "firstPlayed": "2026-11-15T19:02:44.120000Z",
-      "lastPlayed": "2026-12-18T15:46:29.240000Z"
+      "lastPlayed": "2026-12-18T16:41:10.450000Z"
     },
     {
       "titleId": "PPSA25153_00",
@@ -1518,11 +1529,11 @@
       "name": "NBA 2K27",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0919/8a74b63abd198a9ca07d360a6e7fb9c579c87985fb6b2e95.png",
       "category": "ps5_native_game",
-      "playCount": 2,
-      "playDurationIso": "PT45M20S",
-      "playDurationMinutes": 45,
+      "playCount": 3,
+      "playDurationIso": "PT1H32M55S",
+      "playDurationMinutes": 93,
       "firstPlayed": "2026-12-18T01:45:58.470000Z",
-      "lastPlayed": "2026-12-18T02:41:23.430000Z"
+      "lastPlayed": "2026-12-18T19:34:54.510000Z"
     }
   ],
   "trophyTitles": [
@@ -2473,6 +2484,28 @@
       "lastTrophyAt": "2025-08-19T22:18:06Z"
     },
     {
+      "npCommunicationId": "NPWR21090_00",
+      "name": "Tom Clancy’s Rainbow Six® Extraction",
+      "platform": "PS5",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR21090_00/8c75e9eb-3113-400d-bf04-eebcca4f3314.png",
+      "defined": {
+        "bronze": 26,
+        "silver": 13,
+        "gold": 3,
+        "platinum": 1
+      },
+      "earned": {
+        "bronze": 2,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTotal": 2,
+      "progress": 2,
+      "hasPlatinum": false,
+      "lastTrophyAt": "2026-12-18T20:13:50Z"
+    },
+    {
       "npCommunicationId": "NPWR21143_00",
       "name": "Avatar: Frontiers of Pandora™",
       "platform": "PS5",
@@ -3012,15 +3045,15 @@
         "platinum": 1
       },
       "earned": {
-        "bronze": 9,
+        "bronze": 10,
         "silver": 4,
         "gold": 0,
         "platinum": 0
       },
-      "earnedTotal": 13,
-      "progress": 24,
+      "earnedTotal": 14,
+      "progress": 25,
       "hasPlatinum": false,
-      "lastTrophyAt": "2026-10-30T21:29:40Z"
+      "lastTrophyAt": "2026-12-18T17:36:21Z"
     },
     {
       "npCommunicationId": "NPWR25716_00",
@@ -3724,7 +3757,7 @@
       "earnedTotal": 10,
       "progress": 14,
       "hasPlatinum": false,
-      "lastTrophyAt": "2026-11-07T19:28:27Z"
+      "lastTrophyAt": "2026-12-18T17:32:30Z"
     },
     {
       "npCommunicationId": "NPWR38640_00",

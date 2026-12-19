@@ -4,7 +4,7 @@
     "key": "nadia",
     "displayName": "Nadia"
   },
-  "capturedAt": "2026-12-18T16:36:55.337Z",
+  "capturedAt": "2026-12-19T15:40:53.145Z",
   "playedTitles": [
     {
       "titleId": "CUSA00079_00",
@@ -55,11 +55,11 @@
       "name": "LEGO® Worlds",
       "imageUrl": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA02979_00/3/i_d38f9cbc8fec7c7a46f5905841846f01a194778f5d550a6e6b2a88a3e37adc50/i/icon0.png",
       "category": "ps4_game",
-      "playCount": 131,
-      "playDurationIso": "PT156H48M43S",
-      "playDurationMinutes": 9409,
+      "playCount": 132,
+      "playDurationIso": "PT157H19M42S",
+      "playDurationMinutes": 9440,
       "firstPlayed": "2024-09-06T13:20:00.440000Z",
-      "lastPlayed": "2026-11-14T22:01:27.090000Z"
+      "lastPlayed": "2026-12-18T18:27:54.780000Z"
     },
     {
       "titleId": "CUSA05462_00",
@@ -375,10 +375,10 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202204/0413/FSpxZI2qYcriljLKCTnyAvcQ.png",
       "category": "ps5_native_game",
       "playCount": 2,
-      "playDurationIso": "PT36H30M33S",
-      "playDurationMinutes": 2191,
+      "playDurationIso": "PT37H17M28S",
+      "playDurationMinutes": 2237,
       "firstPlayed": "2026-05-28T16:05:59.690000Z",
-      "lastPlayed": "2026-12-18T15:46:26.820000Z"
+      "lastPlayed": "2026-12-18T23:36:31.880000Z"
     },
     {
       "titleId": "PPSA05398_00",
