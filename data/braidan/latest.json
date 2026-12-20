@@ -4,7 +4,7 @@
     "key": "braidan",
     "displayName": "Braidan"
   },
-  "capturedAt": "2026-12-19T15:40:52.064Z",
+  "capturedAt": "2026-12-20T15:56:55.368Z",
   "playedTitles": [
     {
       "titleId": "CUSA00079_00",
@@ -814,11 +814,11 @@
       "name": "Goat Simulator 3",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202204/0413/FSpxZI2qYcriljLKCTnyAvcQ.png",
       "category": "ps5_native_game",
-      "playCount": 105,
-      "playDurationIso": "PT108H42M23S",
-      "playDurationMinutes": 6522,
+      "playCount": 108,
+      "playDurationIso": "PT113H26M2S",
+      "playDurationMinutes": 6806,
       "firstPlayed": "2025-12-13T20:10:07.960000Z",
-      "lastPlayed": "2026-12-19T15:23:38.280000Z"
+      "lastPlayed": "2026-12-20T15:21:23.510000Z"
     },
     {
       "titleId": "PPSA04476_00",
@@ -3069,13 +3069,13 @@
       "earned": {
         "bronze": 21,
         "silver": 4,
-        "gold": 3,
+        "gold": 4,
         "platinum": 0
       },
-      "earnedTotal": 28,
-      "progress": 38,
+      "earnedTotal": 29,
+      "progress": 43,
       "hasPlatinum": false,
-      "lastTrophyAt": "2026-12-18T14:55:11Z"
+      "lastTrophyAt": "2026-12-19T15:59:42Z"
     },
     {
       "npCommunicationId": "NPWR27252_00",
