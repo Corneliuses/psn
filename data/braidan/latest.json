@@ -4,7 +4,7 @@
     "key": "braidan",
     "displayName": "Braidan"
   },
-  "capturedAt": "2026-12-20T15:56:55.368Z",
+  "capturedAt": "2026-12-21T20:03:29.875Z",
   "playedTitles": [
     {
       "titleId": "CUSA00079_00",
@@ -636,7 +636,7 @@
     {
       "titleId": "PPSA01922_00",
       "name": "Fortnite",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/0318/71d9fb31e4023ff2e5be7b630773c794fea5de1b4315375f.png",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1600/8daccda6a564a67707c9a4cec367d81eae04251eb6df4868.png",
       "category": "ps5_native_game",
       "playCount": 9,
       "playDurationIso": "PT1H23M50S",
@@ -814,11 +814,11 @@
       "name": "Goat Simulator 3",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202204/0413/FSpxZI2qYcriljLKCTnyAvcQ.png",
       "category": "ps5_native_game",
-      "playCount": 108,
-      "playDurationIso": "PT113H26M2S",
-      "playDurationMinutes": 6806,
+      "playCount": 109,
+      "playDurationIso": "PT115H19M19S",
+      "playDurationMinutes": 6919,
       "firstPlayed": "2025-12-13T20:10:07.960000Z",
-      "lastPlayed": "2026-12-20T15:21:23.510000Z"
+      "lastPlayed": "2026-12-21T14:41:22.990000Z"
     },
     {
       "titleId": "PPSA04476_00",
@@ -1428,7 +1428,7 @@
     {
       "titleId": "PPSA27622_00",
       "name": "ASTRONEER",
-      "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202112/2003/nbujA0GRPoK5H6SXWKVuPMsQ.png",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1618/31321e6a70e76a1ad0071f869211b722467c7c953ed4bba5.png",
       "category": "ps5_native_game",
       "playCount": 2,
       "playDurationIso": "PT24M9S",
@@ -1529,11 +1529,11 @@
       "name": "NBA 2K27",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0919/8a74b63abd198a9ca07d360a6e7fb9c579c87985fb6b2e95.png",
       "category": "ps5_native_game",
-      "playCount": 3,
-      "playDurationIso": "PT1H32M55S",
-      "playDurationMinutes": 93,
+      "playCount": 5,
+      "playDurationIso": "PT6H20M8S",
+      "playDurationMinutes": 380,
       "firstPlayed": "2026-12-18T01:45:58.470000Z",
-      "lastPlayed": "2026-12-18T19:34:54.510000Z"
+      "lastPlayed": "2026-12-21T16:47:26.180000Z"
     }
   ],
   "trophyTitles": [
@@ -3069,13 +3069,13 @@
       "earned": {
         "bronze": 21,
         "silver": 4,
-        "gold": 4,
+        "gold": 5,
         "platinum": 0
       },
-      "earnedTotal": 29,
-      "progress": 43,
+      "earnedTotal": 30,
+      "progress": 48,
       "hasPlatinum": false,
-      "lastTrophyAt": "2026-12-19T15:59:42Z"
+      "lastTrophyAt": "2026-12-21T14:30:12Z"
     },
     {
       "npCommunicationId": "NPWR27252_00",

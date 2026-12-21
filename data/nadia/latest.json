@@ -4,7 +4,7 @@
     "key": "nadia",
     "displayName": "Nadia"
   },
-  "capturedAt": "2026-12-20T15:56:56.085Z",
+  "capturedAt": "2026-12-21T20:03:30.964Z",
   "playedTitles": [
     {
       "titleId": "CUSA00079_00",
@@ -672,10 +672,10 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/0821/ade7404425c20a8c9dfddb1f6fec66f3fa1596046a450efa.png",
       "category": "ps5_native_game",
       "playCount": 15,
-      "playDurationIso": "PT14H44M34S",
-      "playDurationMinutes": 885,
+      "playDurationIso": "PT14H57M25S",
+      "playDurationMinutes": 897,
       "firstPlayed": "2026-01-10T13:56:49.040000Z",
-      "lastPlayed": "2026-11-08T14:55:21.540000Z"
+      "lastPlayed": "2026-12-21T18:01:51.410000Z"
     },
     {
       "titleId": "PPSA29413_00",
