@@ -4,7 +4,7 @@
     "key": "braidan",
     "displayName": "Braidan"
   },
-  "capturedAt": "2026-12-22T17:50:46.232Z",
+  "capturedAt": "2026-12-23T17:44:13.921Z",
   "playedTitles": [
     {
       "titleId": "CUSA00079_00",
@@ -122,10 +122,10 @@
       "imageUrl": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA02979_00/3/i_d38f9cbc8fec7c7a46f5905841846f01a194778f5d550a6e6b2a88a3e37adc50/i/icon0.png",
       "category": "ps4_game",
       "playCount": 119,
-      "playDurationIso": "PT181H24M37S",
-      "playDurationMinutes": 10885,
+      "playDurationIso": "PT186H27M25S",
+      "playDurationMinutes": 11187,
       "firstPlayed": "2024-08-29T11:44:21.390000Z",
-      "lastPlayed": "2026-12-22T16:45:22.460000Z"
+      "lastPlayed": "2026-12-22T21:49:59.660000Z"
     },
     {
       "titleId": "CUSA03293_00",
@@ -814,11 +814,11 @@
       "name": "Goat Simulator 3",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202204/0413/FSpxZI2qYcriljLKCTnyAvcQ.png",
       "category": "ps5_native_game",
-      "playCount": 110,
-      "playDurationIso": "PT118H29M30S",
-      "playDurationMinutes": 7110,
+      "playCount": 112,
+      "playDurationIso": "PT119H8M35S",
+      "playDurationMinutes": 7149,
       "firstPlayed": "2025-12-13T20:10:07.960000Z",
-      "lastPlayed": "2026-12-22T16:43:14.990000Z"
+      "lastPlayed": "2026-12-23T13:45:17.550000Z"
     },
     {
       "titleId": "PPSA04476_00",
@@ -1442,10 +1442,10 @@
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/0821/ade7404425c20a8c9dfddb1f6fec66f3fa1596046a450efa.png",
       "category": "ps5_native_game",
       "playCount": 11,
-      "playDurationIso": "PT14H18M19S",
-      "playDurationMinutes": 858,
+      "playDurationIso": "PT14H39M37S",
+      "playDurationMinutes": 880,
       "firstPlayed": "2025-12-13T13:06:54.850000Z",
-      "lastPlayed": "2026-11-07T18:30:41.540000Z"
+      "lastPlayed": "2026-12-22T22:11:24.220000Z"
     },
     {
       "titleId": "PPSA29413_00",
@@ -4241,7 +4241,7 @@
       "earnedTotal": 19,
       "progress": 49,
       "hasPlatinum": false,
-      "lastTrophyAt": "2026-11-07T18:29:29Z"
+      "lastTrophyAt": "2026-12-22T22:10:48Z"
     },
     {
       "npCommunicationId": "NPWR51159_00",
