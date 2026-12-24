@@ -4,7 +4,7 @@
     "key": "braidan",
     "displayName": "Braidan"
   },
-  "capturedAt": "2026-12-23T17:44:13.921Z",
+  "capturedAt": "2026-12-24T17:32:36.064Z",
   "playedTitles": [
     {
       "titleId": "CUSA00079_00",
@@ -269,6 +269,17 @@
       "playDurationMinutes": 296,
       "firstPlayed": "2026-02-03T12:37:50.800000Z",
       "lastPlayed": "2026-11-23T14:46:43.190000Z"
+    },
+    {
+      "titleId": "CUSA08141_00",
+      "name": "Brawlout",
+      "imageUrl": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA05544_00/5/i_ba2fe3abd25010e8c79856807c5aa3801c6972e34c0aa4be18f1fbeabac83027/i/icon0.png",
+      "category": "unknown",
+      "playCount": 1,
+      "playDurationIso": "PT3M35S",
+      "playDurationMinutes": 4,
+      "firstPlayed": "2026-12-24T14:08:10.880000Z",
+      "lastPlayed": "2026-12-24T14:08:10.880000Z"
     },
     {
       "titleId": "CUSA08469_00",
@@ -561,11 +572,11 @@
       "name": "Netflix",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202010/1422/i0AxG1FE1AMNq0KrcXepdYrd.png",
       "category": "ps5_native_media_app",
-      "playCount": 38,
-      "playDurationIso": "PT35H13M42S",
-      "playDurationMinutes": 2114,
+      "playCount": 39,
+      "playDurationIso": "PT35H50M37S",
+      "playDurationMinutes": 2151,
       "firstPlayed": "2023-11-14T21:36:52.190000Z",
-      "lastPlayed": "2026-12-04T02:15:35.850000Z"
+      "lastPlayed": "2026-12-23T20:45:52.290000Z"
     },
     {
       "titleId": "PPSA01650_00",
@@ -814,11 +825,11 @@
       "name": "Goat Simulator 3",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202204/0413/FSpxZI2qYcriljLKCTnyAvcQ.png",
       "category": "ps5_native_game",
-      "playCount": 112,
-      "playDurationIso": "PT119H8M35S",
-      "playDurationMinutes": 7149,
+      "playCount": 115,
+      "playDurationIso": "PT120H45M23S",
+      "playDurationMinutes": 7245,
       "firstPlayed": "2025-12-13T20:10:07.960000Z",
-      "lastPlayed": "2026-12-23T13:45:17.550000Z"
+      "lastPlayed": "2026-12-24T14:07:44.210000Z"
     },
     {
       "titleId": "PPSA04476_00",
@@ -1470,6 +1481,17 @@
       "lastPlayed": "2026-07-10T14:54:54.490000Z"
     },
     {
+      "titleId": "PPSA30060_00",
+      "name": "Piece Out: Avatarland",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202601/1313/1f09b32795690ebc915e31da1d933e8a53744aa98f5f13d1.png",
+      "category": "ps5_native_game",
+      "playCount": 1,
+      "playDurationIso": "PT14S",
+      "playDurationMinutes": 0,
+      "firstPlayed": "2026-12-23T20:08:18.980000Z",
+      "lastPlayed": "2026-12-23T20:08:44.660000Z"
+    },
+    {
       "titleId": "PPSA30836_00",
       "name": "The Cabin Factory",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202506/1014/7b6ea96e448c16763324608bb2a9992c3ad7078312728dba.png",
@@ -1496,11 +1518,11 @@
       "name": "Grounded 2",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0316/a79dd27918cc2856b6f459dec2857548cfea7db7a85af544.png",
       "category": "ps5_native_game",
-      "playCount": 175,
+      "playCount": 176,
       "playDurationIso": "PT204H43M52S",
       "playDurationMinutes": 12284,
       "firstPlayed": "2026-08-11T17:12:03.260000Z",
-      "lastPlayed": "2026-12-01T04:29:15.070000Z"
+      "lastPlayed": "2026-12-24T14:11:48.310000Z"
     },
     {
       "titleId": "PPSA33626_00",
@@ -1527,7 +1549,7 @@
     {
       "titleId": "PPSA35889_00",
       "name": "NBA 2K27",
-      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0919/8a74b63abd198a9ca07d360a6e7fb9c579c87985fb6b2e95.png",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2913/4a31f711e2ff460cd44ad646983f36533278cea61f639be9.png",
       "category": "ps5_native_game",
       "playCount": 5,
       "playDurationIso": "PT6H20M8S",
@@ -2196,6 +2218,28 @@
       "progress": 88,
       "hasPlatinum": true,
       "lastTrophyAt": "2025-01-11T13:35:08Z"
+    },
+    {
+      "npCommunicationId": "NPWR15885_00",
+      "name": "Brawlout",
+      "platform": "PS4",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR15885_00_005CD6F57665D45B4C2189A2FBED0CAA8FE63D01F0/21A1BDF920405D547421452517A08E0E864AD498.PNG",
+      "defined": {
+        "bronze": 17,
+        "silver": 10,
+        "gold": 5,
+        "platinum": 1
+      },
+      "earned": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTotal": 0,
+      "progress": 0,
+      "hasPlatinum": false,
+      "lastTrophyAt": "2026-12-24T14:11:50Z"
     },
     {
       "npCommunicationId": "NPWR16001_00",
@@ -4286,6 +4330,28 @@
       "progress": 41,
       "hasPlatinum": false,
       "lastTrophyAt": "2026-07-10T14:52:14Z"
+    },
+    {
+      "npCommunicationId": "NPWR52383_00",
+      "name": "Piece Out: Avatarland",
+      "platform": "PS5",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR52383_00/1f500b89-548b-477c-9d94-fc193bd61db7.png",
+      "defined": {
+        "bronze": 7,
+        "silver": 12,
+        "gold": 12,
+        "platinum": 1
+      },
+      "earned": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTotal": 0,
+      "progress": 0,
+      "hasPlatinum": false,
+      "lastTrophyAt": "2026-12-23T20:08:21Z"
     },
     {
       "npCommunicationId": "NPWR52886_00",
