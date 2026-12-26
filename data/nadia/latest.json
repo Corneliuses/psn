@@ -4,7 +4,7 @@
     "key": "nadia",
     "displayName": "Nadia"
   },
-  "capturedAt": "2026-12-25T17:29:26.526Z",
+  "capturedAt": "2026-12-26T16:46:11.107Z",
   "playedTitles": [
     {
       "titleId": "CUSA00079_00",
@@ -55,11 +55,11 @@
       "name": "LEGO® Worlds",
       "imageUrl": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA02979_00/3/i_d38f9cbc8fec7c7a46f5905841846f01a194778f5d550a6e6b2a88a3e37adc50/i/icon0.png",
       "category": "ps4_game",
-      "playCount": 133,
+      "playCount": 134,
       "playDurationIso": "PT162H24M7S",
       "playDurationMinutes": 9744,
       "firstPlayed": "2024-09-06T13:20:00.440000Z",
-      "lastPlayed": "2026-12-22T21:49:59.660000Z"
+      "lastPlayed": "2026-12-26T14:48:09.160000Z"
     },
     {
       "titleId": "CUSA05462_00",
@@ -616,11 +616,11 @@
       "name": "ASTRO BOT",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202406/0500/8f15268257b878597757fcc5f2c9545840867bc71fc863b1.png",
       "category": "ps5_native_game",
-      "playCount": 5,
-      "playDurationIso": "PT4H2M5S",
-      "playDurationMinutes": 242,
+      "playCount": 6,
+      "playDurationIso": "PT4H19M16S",
+      "playDurationMinutes": 259,
       "firstPlayed": "2025-03-21T20:25:50.240000Z",
-      "lastPlayed": "2026-04-23T22:08:32.660000Z"
+      "lastPlayed": "2026-12-26T13:37:07.930000Z"
     },
     {
       "titleId": "PPSA22862_00",
@@ -671,11 +671,11 @@
       "name": "LEGO® Party!",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/0821/ade7404425c20a8c9dfddb1f6fec66f3fa1596046a450efa.png",
       "category": "ps5_native_game",
-      "playCount": 16,
-      "playDurationIso": "PT15H18M43S",
-      "playDurationMinutes": 919,
+      "playCount": 17,
+      "playDurationIso": "PT15H39M52S",
+      "playDurationMinutes": 940,
       "firstPlayed": "2026-01-10T13:56:49.040000Z",
-      "lastPlayed": "2026-12-22T22:11:24.220000Z"
+      "lastPlayed": "2026-12-26T14:48:05.720000Z"
     },
     {
       "titleId": "PPSA29413_00",
@@ -2096,7 +2096,7 @@
       "earnedTotal": 20,
       "progress": 49,
       "hasPlatinum": false,
-      "lastTrophyAt": "2026-12-22T22:10:47Z"
+      "lastTrophyAt": "2026-12-26T14:47:53Z"
     },
     {
       "npCommunicationId": "NPWR51159_00",
