@@ -4,7 +4,7 @@
     "key": "nadia",
     "displayName": "Nadia"
   },
-  "capturedAt": "2026-12-26T16:46:11.107Z",
+  "capturedAt": "2026-12-27T17:15:58.827Z",
   "playedTitles": [
     {
       "titleId": "CUSA00079_00",
@@ -56,10 +56,10 @@
       "imageUrl": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA02979_00/3/i_d38f9cbc8fec7c7a46f5905841846f01a194778f5d550a6e6b2a88a3e37adc50/i/icon0.png",
       "category": "ps4_game",
       "playCount": 134,
-      "playDurationIso": "PT162H24M7S",
+      "playDurationIso": "PT162H24M8S",
       "playDurationMinutes": 9744,
       "firstPlayed": "2024-09-06T13:20:00.440000Z",
-      "lastPlayed": "2026-12-26T14:48:09.160000Z"
+      "lastPlayed": "2026-12-26T14:48:21.920000Z"
     },
     {
       "titleId": "CUSA05462_00",
@@ -396,11 +396,11 @@
       "name": "Disney Dreamlight Valley",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0318/24f1b6f37f6295196a8055bcf43c2b95609bd0850ac4f023.png",
       "category": "ps5_native_game",
-      "playCount": 33,
-      "playDurationIso": "PT21H59M6S",
-      "playDurationMinutes": 1319,
+      "playCount": 35,
+      "playDurationIso": "PT22H43M35S",
+      "playDurationMinutes": 1364,
       "firstPlayed": "2024-04-03T20:21:24.880000Z",
-      "lastPlayed": "2026-01-25T18:45:20.950000Z"
+      "lastPlayed": "2026-12-27T13:42:52.340000Z"
     },
     {
       "titleId": "PPSA06653_00",
@@ -671,11 +671,11 @@
       "name": "LEGO® Party!",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202508/0821/ade7404425c20a8c9dfddb1f6fec66f3fa1596046a450efa.png",
       "category": "ps5_native_game",
-      "playCount": 17,
-      "playDurationIso": "PT15H39M52S",
-      "playDurationMinutes": 940,
+      "playCount": 18,
+      "playDurationIso": "PT16H25M23S",
+      "playDurationMinutes": 985,
       "firstPlayed": "2026-01-10T13:56:49.040000Z",
-      "lastPlayed": "2026-12-26T14:48:05.720000Z"
+      "lastPlayed": "2026-12-27T14:28:50.570000Z"
     },
     {
       "titleId": "PPSA29413_00",
@@ -2096,7 +2096,7 @@
       "earnedTotal": 20,
       "progress": 49,
       "hasPlatinum": false,
-      "lastTrophyAt": "2026-12-26T14:47:53Z"
+      "lastTrophyAt": "2026-12-27T14:06:08Z"
     },
     {
       "npCommunicationId": "NPWR51159_00",
