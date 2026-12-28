@@ -4,7 +4,7 @@
     "key": "braidan",
     "displayName": "Braidan"
   },
-  "capturedAt": "2026-12-27T17:15:57.988Z",
+  "capturedAt": "2026-12-28T21:21:28.359Z",
   "playedTitles": [
     {
       "titleId": "CUSA00079_00",
@@ -122,10 +122,10 @@
       "imageUrl": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA02979_00/3/i_d38f9cbc8fec7c7a46f5905841846f01a194778f5d550a6e6b2a88a3e37adc50/i/icon0.png",
       "category": "ps4_game",
       "playCount": 120,
-      "playDurationIso": "PT186H27M25S",
-      "playDurationMinutes": 11187,
+      "playDurationIso": "PT189H29M11S",
+      "playDurationMinutes": 11369,
       "firstPlayed": "2024-08-29T11:44:21.390000Z",
-      "lastPlayed": "2026-12-26T14:48:09.160000Z"
+      "lastPlayed": "2026-12-28T15:51:55.460000Z"
     },
     {
       "titleId": "CUSA03293_00",
@@ -517,11 +517,11 @@
       "name": "Marvel's Spider-Man",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202011/0402/C784xeOFo2wViCf4m5bxgoeH.png",
       "category": "ps5_native_game",
-      "playCount": 18,
-      "playDurationIso": "PT9H37M57S",
-      "playDurationMinutes": 578,
+      "playCount": 19,
+      "playDurationIso": "PT12H13M2S",
+      "playDurationMinutes": 733,
       "firstPlayed": "2023-11-09T20:38:30.230000Z",
-      "lastPlayed": "2026-02-21T12:43:18.090000Z"
+      "lastPlayed": "2026-12-28T19:39:43.310000Z"
     },
     {
       "titleId": "PPSA01492_00",
@@ -825,11 +825,11 @@
       "name": "Goat Simulator 3",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202204/0413/FSpxZI2qYcriljLKCTnyAvcQ.png",
       "category": "ps5_native_game",
-      "playCount": 115,
-      "playDurationIso": "PT120H45M23S",
-      "playDurationMinutes": 7245,
+      "playCount": 118,
+      "playDurationIso": "PT121H24M52S",
+      "playDurationMinutes": 7285,
       "firstPlayed": "2025-12-13T20:10:07.960000Z",
-      "lastPlayed": "2026-12-24T14:07:44.210000Z"
+      "lastPlayed": "2026-12-28T17:02:53.580000Z"
     },
     {
       "titleId": "PPSA04476_00",
@@ -869,11 +869,11 @@
       "name": "Disney Dreamlight Valley",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0318/24f1b6f37f6295196a8055bcf43c2b95609bd0850ac4f023.png",
       "category": "ps5_native_game",
-      "playCount": 82,
-      "playDurationIso": "PT55H40M17S",
-      "playDurationMinutes": 3340,
+      "playCount": 83,
+      "playDurationIso": "PT56H14M57S",
+      "playDurationMinutes": 3375,
       "firstPlayed": "2024-11-10T13:38:46.390000Z",
-      "lastPlayed": "2026-12-27T13:42:52.340000Z"
+      "lastPlayed": "2026-12-27T21:39:21.240000Z"
     },
     {
       "titleId": "PPSA06081_00",
@@ -1551,11 +1551,11 @@
       "name": "NBA 2K27",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2913/4a31f711e2ff460cd44ad646983f36533278cea61f639be9.png",
       "category": "ps5_native_game",
-      "playCount": 5,
-      "playDurationIso": "PT6H20M8S",
-      "playDurationMinutes": 380,
+      "playCount": 6,
+      "playDurationIso": "PT7H12M15S",
+      "playDurationMinutes": 432,
       "firstPlayed": "2026-12-18T01:45:58.470000Z",
-      "lastPlayed": "2026-12-21T16:47:26.180000Z"
+      "lastPlayed": "2026-12-28T20:32:06.050000Z"
     }
   ],
   "trophyTitles": [
