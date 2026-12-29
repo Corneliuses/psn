@@ -240,3 +240,24 @@ test('the production build serves the favicon, manifest and app icons', async ({
     expect(response.headers()['content-type'], icon.src).toBe('image/png');
   }
 });
+
+/** The game picker (/together/pick): both players choose, then a result renders. */
+test('the game picker takes two lists and settles on something', async ({ page }) => {
+  const errors = collectErrors(page);
+  await page.goto('/together', { waitUntil: 'networkidle' });
+  await page.getByRole('link', { name: /Pick a game/ }).click();
+  await expect(page.getByRole('heading', { level: 1, name: 'Pick a game' })).toBeVisible();
+
+  const [a, b] = psnConfig.players;
+  const options = page.getByRole('main').locator('button[aria-pressed]');
+  await options.first().click();
+  await page.getByRole('button', { name: `Done, pass to ${b!.displayName}` }).click();
+  await expect(page.getByRole('heading', { name: `${b!.displayName}, what are you up for?` })).toBeVisible();
+  await options.first().click();
+  await page.getByRole('button', { name: 'See what we’re playing' }).click();
+  await expect(page.getByRole('heading', { name: /^You both picked / })).toBeVisible();
+
+  await page.getByRole('button', { name: 'Start over' }).click();
+  await expect(page.getByRole('heading', { name: `${a!.displayName}, what are you up for?` })).toBeVisible();
+  expect(errors, 'unexpected browser errors on /together/pick').toEqual([]);
+});
