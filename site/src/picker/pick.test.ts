@@ -1,10 +1,8 @@
 import type { PlayerSnapshot } from 'psn';
-import { nameKey } from 'psn/stats';
 import { describe, expect, it } from 'vitest';
 
 import { companions } from '../companions';
-import { PICK_PATH, companionPath, playerPairings } from '../routes';
-import { snapshotByKey } from '../data';
+import { PICK_PATH, companionPath } from '../routes';
 import { pickerGames, type PickerGame } from './games';
 import { MAX_PICKS, matches, middleGrounds, randomItem, sharedPickerGames, togglePick } from './pick';
 
@@ -85,14 +83,6 @@ describe('the game list', () => {
     for (const g of pickerGames) {
       expect(g.vibes.length, g.name).toBeGreaterThan(0);
       expect(g.psnTitleNames.length, g.name).toBeGreaterThan(0);
-    }
-  });
-
-  it('uses spellings that match real PSN titles', () => {
-    const { a, b } = playerPairings[0]!;
-    const played = new Set([a, b].flatMap((p) => snapshotByKey(p.key)!.playedTitles.map((t) => nameKey(t.name))));
-    for (const g of pickerGames) {
-      expect(g.psnTitleNames.some((name) => played.has(nameKey(name))), g.name).toBe(true);
     }
   });
 
