@@ -38,12 +38,6 @@
         "released": "2002-10-27"
       },
       {
-        "name": "The Elder Scrolls V: Skyrim",
-        "rawgId": 5679,
-        "rating": 94,
-        "released": "2011-11-11"
-      },
-      {
         "name": "Batman: Arkham City",
         "rawgId": 28623,
         "rating": 94,
@@ -60,6 +54,12 @@
         "rawgId": 4062,
         "rating": 94,
         "released": "2013-03-26"
+      },
+      {
+        "name": "The Elder Scrolls V: Skyrim",
+        "rawgId": 5679,
+        "rating": 94,
+        "released": "2011-11-11"
       }
     ],
     "Adventure": [
@@ -193,7 +193,7 @@
     "Indie"
   ],
   "metadata": {
-    "generated_at": "2026-12-28T21:21:34.220Z",
+    "generated_at": "2026-12-29T18:30:39.829Z",
     "rawg_base_url": "https://rawg.io",
     "attribution": "Data from RAWG.io",
     "build": "v0.1.0"

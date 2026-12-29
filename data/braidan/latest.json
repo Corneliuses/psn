@@ -4,7 +4,7 @@
     "key": "braidan",
     "displayName": "Braidan"
   },
-  "capturedAt": "2026-12-28T21:21:28.359Z",
+  "capturedAt": "2026-12-29T18:30:25.703Z",
   "playedTitles": [
     {
       "titleId": "CUSA00079_00",
@@ -16,6 +16,17 @@
       "playDurationMinutes": 20,
       "firstPlayed": "2024-05-20T16:38:53.710000Z",
       "lastPlayed": "2024-05-20T16:59:35.840000Z"
+    },
+    {
+      "titleId": "CUSA00083_00",
+      "name": "LEGO® Marvel™ Super Heroes",
+      "imageUrl": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA00044_00/9/i_f912240e371b4d4f34454b1e5ca368f94e82b3001093b78b0240923baebcee7c/i/icon0.png",
+      "category": "ps4_game",
+      "playCount": 1,
+      "playDurationIso": "PT0S",
+      "playDurationMinutes": 0,
+      "firstPlayed": "2026-12-29T12:55:57.020000Z",
+      "lastPlayed": "2026-12-29T12:55:57.020000Z"
     },
     {
       "titleId": "CUSA00084_00",
@@ -121,11 +132,11 @@
       "name": "LEGO® Worlds",
       "imageUrl": "https://image.api.playstation.com/gs2-sec/appkgo/prod/CUSA02979_00/3/i_d38f9cbc8fec7c7a46f5905841846f01a194778f5d550a6e6b2a88a3e37adc50/i/icon0.png",
       "category": "ps4_game",
-      "playCount": 120,
-      "playDurationIso": "PT189H29M11S",
-      "playDurationMinutes": 11369,
+      "playCount": 122,
+      "playDurationIso": "PT192H24M54S",
+      "playDurationMinutes": 11545,
       "firstPlayed": "2024-08-29T11:44:21.390000Z",
-      "lastPlayed": "2026-12-28T15:51:55.460000Z"
+      "lastPlayed": "2026-12-29T15:56:01.600000Z"
     },
     {
       "titleId": "CUSA03293_00",
@@ -869,11 +880,11 @@
       "name": "Disney Dreamlight Valley",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202611/0318/24f1b6f37f6295196a8055bcf43c2b95609bd0850ac4f023.png",
       "category": "ps5_native_game",
-      "playCount": 83,
-      "playDurationIso": "PT56H14M57S",
-      "playDurationMinutes": 3375,
+      "playCount": 84,
+      "playDurationIso": "PT56H27M12S",
+      "playDurationMinutes": 3387,
       "firstPlayed": "2024-11-10T13:38:46.390000Z",
-      "lastPlayed": "2026-12-27T21:39:21.240000Z"
+      "lastPlayed": "2026-12-29T12:55:52.730000Z"
     },
     {
       "titleId": "PPSA06081_00",
@@ -1602,6 +1613,28 @@
       "progress": 1,
       "hasPlatinum": false,
       "lastTrophyAt": "2024-05-20T16:58:10Z"
+    },
+    {
+      "npCommunicationId": "NPWR05341_00",
+      "name": "LEGO® MARVEL Super Heroes",
+      "platform": "PS4",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR05341_00_007AD3964B67D865810DEF7380209937FBE495843D/FF1AFF017F589B451E6A15DFBAA2A147730333E1.PNG",
+      "defined": {
+        "bronze": 38,
+        "silver": 4,
+        "gold": 3,
+        "platinum": 1
+      },
+      "earned": {
+        "bronze": 0,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTotal": 0,
+      "progress": 0,
+      "hasPlatinum": false,
+      "lastTrophyAt": "2026-12-29T12:56:02Z"
     },
     {
       "npCommunicationId": "NPWR05422_00",
