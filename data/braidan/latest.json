@@ -4,7 +4,7 @@
     "key": "braidan",
     "displayName": "Braidan"
   },
-  "capturedAt": "2026-12-29T18:30:25.703Z",
+  "capturedAt": "2026-12-30T18:16:53.768Z",
   "playedTitles": [
     {
       "titleId": "CUSA00079_00",
@@ -491,6 +491,17 @@
       "lastPlayed": "2025-06-18T12:30:08.680000Z"
     },
     {
+      "titleId": "CUSA59673_00",
+      "name": "Buffet Boss",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/0213/baa197f44ba6a62ac0ce549b497900691088a090ef55168e.png",
+      "category": "ps4_game",
+      "playCount": 2,
+      "playDurationIso": "PT16M2S",
+      "playDurationMinutes": 16,
+      "firstPlayed": "2026-12-30T14:27:31.020000Z",
+      "lastPlayed": "2026-12-30T18:09:26.740000Z"
+    },
+    {
       "titleId": "PPSA01289_00",
       "name": "Sackboy: A Big Adventure",
       "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/1614/TJiBEQMJ9qa93lWBu4sKScY9.png",
@@ -781,11 +792,11 @@
       "name": "Grand Theft Auto V (PlayStation®5)",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202202/2816/K6mmm89oNII1iI1aqaClO0wh.png",
       "category": "ps5_native_game",
-      "playCount": 33,
-      "playDurationIso": "PT39H31M36S",
-      "playDurationMinutes": 2372,
+      "playCount": 34,
+      "playDurationIso": "PT39H45M15S",
+      "playDurationMinutes": 2385,
       "firstPlayed": "2025-12-13T20:45:33.420000Z",
-      "lastPlayed": "2026-12-18T22:30:58.190000Z"
+      "lastPlayed": "2026-12-30T15:25:42.660000Z"
     },
     {
       "titleId": "PPSA03831_00",
@@ -1151,6 +1162,17 @@
       "lastPlayed": "2025-05-17T16:45:53.540000Z"
     },
     {
+      "titleId": "PPSA15178_00",
+      "name": "Stumble Guys",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0309/0e85b56c0f3cc3c1c14038d7ac4732ae04341b3848000dc3.png",
+      "category": "ps5_native_game",
+      "playCount": 1,
+      "playDurationIso": "PT1H12M20S",
+      "playDurationMinutes": 72,
+      "firstPlayed": "2026-12-30T13:12:51.750000Z",
+      "lastPlayed": "2026-12-30T14:27:27.550000Z"
+    },
+    {
       "titleId": "PPSA15301_00",
       "name": "NBA 2K24",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202306/2609/278035a1f94e3a07d4d0f74cd61b987af14a833b65a56cd2.png",
@@ -1177,11 +1199,11 @@
       "name": "Grounded PS4® & PS5®",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202404/1120/64a12b89992b8e34ecace3e5c7d1d39b954c2ab1d73de70a.png",
       "category": "ps5_native_game",
-      "playCount": 248,
-      "playDurationIso": "PT273H9M35S",
-      "playDurationMinutes": 16390,
+      "playCount": 249,
+      "playDurationIso": "PT273H12M56S",
+      "playDurationMinutes": 16393,
       "firstPlayed": "2024-12-02T21:55:32.790000Z",
-      "lastPlayed": "2026-10-11T23:18:30.640000Z"
+      "lastPlayed": "2026-12-30T15:43:15.540000Z"
     },
     {
       "titleId": "PPSA15656_00",
@@ -1272,6 +1294,17 @@
       "lastPlayed": "2026-01-24T13:02:55.620000Z"
     },
     {
+      "titleId": "PPSA19404_00",
+      "name": "Metaball",
+      "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202504/3006/e562bdb0b5d69c118bf27053d4717e0682eca9744686d27b.png",
+      "category": "ps5_native_game",
+      "playCount": 1,
+      "playDurationIso": "PT0S",
+      "playDurationMinutes": 0,
+      "firstPlayed": "2026-12-30T16:44:58.980000Z",
+      "lastPlayed": "2026-12-30T16:44:58.980000Z"
+    },
+    {
       "titleId": "PPSA19769_00",
       "name": "Two Point Museum",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202407/3014/0494ed5040dbb383906f4bab12de9411722c247d769c1f05.png",
@@ -1309,11 +1342,11 @@
       "name": "3on3 Freestyle",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/1506/bd9e3d1f616ec33d4bc34b7a0258d4155d7270a0b0ae934f.png",
       "category": "ps5_native_game",
-      "playCount": 1,
-      "playDurationIso": "PT7M7S",
-      "playDurationMinutes": 7,
+      "playCount": 2,
+      "playDurationIso": "PT12M3S",
+      "playDurationMinutes": 12,
       "firstPlayed": "2026-12-18T01:37:56.060000Z",
-      "lastPlayed": "2026-12-18T01:45:53.170000Z"
+      "lastPlayed": "2026-12-30T17:25:33.630000Z"
     },
     {
       "titleId": "PPSA21564_00",
@@ -1485,11 +1518,11 @@
       "name": "MARVEL Cosmic Invasion",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202510/2212/542f13adf581e38321a86470764dbc0ac1b157ed80e1f8b5.png",
       "category": "ps5_native_game",
-      "playCount": 11,
-      "playDurationIso": "PT6H59M7S",
-      "playDurationMinutes": 419,
+      "playCount": 13,
+      "playDurationIso": "PT7H23M53S",
+      "playDurationMinutes": 444,
       "firstPlayed": "2025-12-03T22:08:20.540000Z",
-      "lastPlayed": "2026-07-10T14:54:54.490000Z"
+      "lastPlayed": "2026-12-30T15:25:46.320000Z"
     },
     {
       "titleId": "PPSA30060_00",
@@ -1529,11 +1562,11 @@
       "name": "Grounded 2",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/0316/a79dd27918cc2856b6f459dec2857548cfea7db7a85af544.png",
       "category": "ps5_native_game",
-      "playCount": 176,
-      "playDurationIso": "PT208H36M11S",
-      "playDurationMinutes": 12516,
+      "playCount": 178,
+      "playDurationIso": "PT209H48M47S",
+      "playDurationMinutes": 12589,
       "firstPlayed": "2026-08-11T17:12:03.260000Z",
-      "lastPlayed": "2026-12-24T18:04:27.320000Z"
+      "lastPlayed": "2026-12-30T16:44:55.990000Z"
     },
     {
       "titleId": "PPSA33626_00",
@@ -1562,11 +1595,11 @@
       "name": "NBA 2K27",
       "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/2913/4a31f711e2ff460cd44ad646983f36533278cea61f639be9.png",
       "category": "ps5_native_game",
-      "playCount": 6,
-      "playDurationIso": "PT7H12M15S",
-      "playDurationMinutes": 432,
+      "playCount": 7,
+      "playDurationIso": "PT7H55M50S",
+      "playDurationMinutes": 476,
       "firstPlayed": "2026-12-18T01:45:58.470000Z",
-      "lastPlayed": "2026-12-28T20:32:06.050000Z"
+      "lastPlayed": "2026-12-30T18:09:23.570000Z"
     }
   ],
   "trophyTitles": [
@@ -3551,6 +3584,28 @@
       "lastTrophyAt": "2025-02-16T17:36:36Z"
     },
     {
+      "npCommunicationId": "NPWR34414_00",
+      "name": "Metaball",
+      "platform": "PS5",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR34414_00/3a1e000a-29a9-4788-afeb-dbc3e01f690e.png",
+      "defined": {
+        "bronze": 10,
+        "silver": 18,
+        "gold": 4,
+        "platinum": 1
+      },
+      "earned": {
+        "bronze": 1,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTotal": 1,
+      "progress": 1,
+      "hasPlatinum": false,
+      "lastTrophyAt": "2026-12-30T16:49:50Z"
+    },
+    {
       "npCommunicationId": "NPWR35812_00",
       "name": "skate.",
       "platform": "PS5",
@@ -3703,6 +3758,28 @@
       "progress": 18,
       "hasPlatinum": false,
       "lastTrophyAt": "2025-05-16T19:53:09Z"
+    },
+    {
+      "npCommunicationId": "NPWR37097_00",
+      "name": "Stumble Guys",
+      "platform": "PS5",
+      "iconUrl": "https://psnobj.prod.dl.playstation.net/psnobj/NPWR37097_00/ab4da1be-0866-4d6b-a110-2c99e5b354d9.png",
+      "defined": {
+        "bronze": 38,
+        "silver": 6,
+        "gold": 5,
+        "platinum": 1
+      },
+      "earned": {
+        "bronze": 5,
+        "silver": 0,
+        "gold": 1,
+        "platinum": 0
+      },
+      "earnedTotal": 6,
+      "progress": 13,
+      "hasPlatinum": false,
+      "lastTrophyAt": "2026-12-30T14:20:21Z"
     },
     {
       "npCommunicationId": "NPWR37389_00",
@@ -4517,6 +4594,28 @@
       "progress": 1,
       "hasPlatinum": false,
       "lastTrophyAt": "2026-12-18T02:08:15Z"
+    },
+    {
+      "npCommunicationId": "NPWR62073_00",
+      "name": "Buffet Boss",
+      "platform": "PS4",
+      "iconUrl": "https://image.api.playstation.com/trophy/np/NPWR62073_00_006D4CCC291D31A1DEBAA1817E5808E47831E9067D/FB38BFD7558AAA2EE1D974FC5E35143841CA006C.PNG",
+      "defined": {
+        "bronze": 4,
+        "silver": 10,
+        "gold": 7,
+        "platinum": 1
+      },
+      "earned": {
+        "bronze": 3,
+        "silver": 0,
+        "gold": 0,
+        "platinum": 0
+      },
+      "earnedTotal": 3,
+      "progress": 4,
+      "hasPlatinum": false,
+      "lastTrophyAt": "2026-12-30T14:39:21Z"
     }
   ]
 }

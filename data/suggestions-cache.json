@@ -305,6 +305,15 @@
     ],
     "checkedAt": "2026-07-24T12:30:47.007Z"
   },
+  "buffet boss": {
+    "rawgId": 898354,
+    "matchedName": "Crime Boss: Rockay City",
+    "genres": [
+      "Shooter",
+      "Action"
+    ],
+    "checkedAt": "2026-12-30T18:16:56.445Z"
+  },
   "bully": {
     "rawgId": 2634,
     "matchedName": "Bully",
@@ -1472,6 +1481,15 @@
     ],
     "checkedAt": "2026-07-24T12:30:47.007Z"
   },
+  "metaball": {
+    "rawgId": 15143,
+    "matchedName": "METAGAL",
+    "genres": [
+      "Indie",
+      "Action"
+    ],
+    "checkedAt": "2026-12-30T18:16:56.445Z"
+  },
   "metal gear solid v: the phantom pain": {
     "rawgId": 3192,
     "matchedName": "Metal Gear Solid V: The Phantom Pain",
@@ -1980,6 +1998,18 @@
       "Simulation"
     ],
     "checkedAt": "2026-07-24T12:30:47.007Z"
+  },
+  "stumble guys": {
+    "rawgId": 326292,
+    "matchedName": "Fall Guys: Ultimate Knockout",
+    "genres": [
+      "Action",
+      "Casual",
+      "Sports",
+      "Indie",
+      "Massively Multiplayer"
+    ],
+    "checkedAt": "2026-12-30T18:16:56.445Z"
   },
   "suicide squad: kill the justice league": {
     "rawgId": 457728,
