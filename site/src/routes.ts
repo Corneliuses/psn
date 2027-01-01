@@ -4,6 +4,8 @@ export const COMPARE_PATH = '/compare';
 export const DISCOVER_PATH = '/discover';
 /** The companion-apps section: a grid of the games we play as a pair. */
 export const TOGETHER_PATH = '/together';
+/** The game picker: two people choose, and it settles what they play. */
+export const PICK_PATH = `${TOGETHER_PATH}/pick`;
 /** The game help desk: the controlled chat bot. */
 export const HELP_PATH = '/help';
 

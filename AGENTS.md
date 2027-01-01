@@ -24,7 +24,8 @@ psn/
 │       ├── components/ # PlayStation component kit (GlassCard, StatTile, TrophyBadge, …) + AppShell
 │       ├── companions/ # Companion-app content: one data file per game + the registry
 │       ├── help/       # client.ts — the browser side of the help desk (POST /api/chat); speech.ts — read-aloud via the Web Speech API
-│       └── pages/      # Splash, Player, Compare, Discover, Together, Companion, Help, NotFound
+│       ├── picker/     # Game picker: hand-kept two-player game list + pure matching rules
+│       └── pages/      # Splash, Player, Compare, Discover, Together, Pick, Companion, Help, NotFound
 ├── server/         # `chat-server` package: Gemini proxy for the help desk + static server (Docker)
 │   ├── src/
 │   │   ├── contract.ts # The /api/chat wire types — the only server file `site/` imports
@@ -218,6 +219,14 @@ works within, and they hold whether or not the skill is used.
   content files never name a color. Trophy metals stay reserved for trophy data.
 - **Say what our content is.** Anything hand-written that could be mistaken for authoritative game
   data (map pins, our notes) carries a caption saying it describes our save, not the game.
+
+## Adding a game to the picker
+
+The picker (`/together/pick`) offers only games both players' snapshots contain **and** that are listed
+in `site/src/picker/games.ts`, because PSN data doesn't say whether a game has a two-player mode. To
+add one, append an entry there: check the console version's real two-player support first (`couch` vs
+`online`), and give it the `vibes` that let the middle-ground suggestion reach it. `picker/pick.ts`
+stays pure, with randomness passed in.
 
 ## Security & Secrets
 
